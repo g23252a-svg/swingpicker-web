@@ -1,0 +1,163 @@
+{
+ "ok": true,
+ "asof": "20261123",
+ "n_days": 86,
+ "universe_mean_pct": -0.43,
+ "depth": 1,
+ "robust_depth": 1,
+ "curve": [
+  {
+   "n": 1,
+   "days": 86,
+   "mean_pct": -1.068,
+   "excess_pct": -0.639,
+   "t": -1.096,
+   "p": 0.2761,
+   "excess_drop_top2": -1.125,
+   "win_rate": 0.3721
+  },
+  {
+   "n": 2,
+   "days": 86,
+   "mean_pct": -0.567,
+   "excess_pct": -0.137,
+   "t": -0.271,
+   "p": 0.7872,
+   "excess_drop_top2": -0.547,
+   "win_rate": 0.407
+  },
+  {
+   "n": 3,
+   "days": 86,
+   "mean_pct": -1.058,
+   "excess_pct": -0.628,
+   "t": -1.543,
+   "p": 0.1264,
+   "excess_drop_top2": -0.929,
+   "win_rate": 0.3372
+  },
+  {
+   "n": 4,
+   "days": 86,
+   "mean_pct": -1.233,
+   "excess_pct": -0.804,
+   "t": -2.13,
+   "p": 0.0361,
+   "excess_drop_top2": -1.121,
+   "win_rate": 0.3256
+  },
+  {
+   "n": 5,
+   "days": 86,
+   "mean_pct": -1.048,
+   "excess_pct": -0.618,
+   "t": -1.724,
+   "p": 0.0884,
+   "excess_drop_top2": -0.881,
+   "win_rate": 0.3256
+  },
+  {
+   "n": 6,
+   "days": 86,
+   "mean_pct": -1.019,
+   "excess_pct": -0.59,
+   "t": -1.919,
+   "p": 0.0584,
+   "excess_drop_top2": -0.796,
+   "win_rate": 0.3256
+  },
+  {
+   "n": 7,
+   "days": 86,
+   "mean_pct": -1.043,
+   "excess_pct": -0.614,
+   "t": -2.033,
+   "p": 0.0452,
+   "excess_drop_top2": -0.804,
+   "win_rate": 0.3256
+  },
+  {
+   "n": 8,
+   "days": 86,
+   "mean_pct": -1.026,
+   "excess_pct": -0.597,
+   "t": -2.083,
+   "p": 0.0403,
+   "excess_drop_top2": -0.787,
+   "win_rate": 0.3488
+  },
+  {
+   "n": 9,
+   "days": 86,
+   "mean_pct": -0.983,
+   "excess_pct": -0.553,
+   "t": -2.0,
+   "p": 0.0487,
+   "excess_drop_top2": -0.709,
+   "win_rate": 0.3256
+  },
+  {
+   "n": 10,
+   "days": 86,
+   "mean_pct": -0.934,
+   "excess_pct": -0.504,
+   "t": -1.834,
+   "p": 0.0701,
+   "excess_drop_top2": -0.639,
+   "win_rate": 0.3372
+  },
+  {
+   "n": 11,
+   "days": 86,
+   "mean_pct": -0.951,
+   "excess_pct": -0.521,
+   "t": -1.943,
+   "p": 0.0554,
+   "excess_drop_top2": -0.649,
+   "win_rate": 0.314
+  },
+  {
+   "n": 12,
+   "days": 86,
+   "mean_pct": -1.036,
+   "excess_pct": -0.606,
+   "t": -2.307,
+   "p": 0.0235,
+   "excess_drop_top2": -0.73,
+   "win_rate": 0.314
+  },
+  {
+   "n": 13,
+   "days": 86,
+   "mean_pct": -0.978,
+   "excess_pct": -0.548,
+   "t": -2.057,
+   "p": 0.0427,
+   "excess_drop_top2": -0.673,
+   "win_rate": 0.3372
+  },
+  {
+   "n": 14,
+   "days": 86,
+   "mean_pct": -0.919,
+   "excess_pct": -0.489,
+   "t": -1.815,
+   "p": 0.0731,
+   "excess_drop_top2": -0.615,
+   "win_rate": 0.3372
+  },
+  {
+   "n": 15,
+   "days": 86,
+   "mean_pct": -0.888,
+   "excess_pct": -0.458,
+   "t": -1.692,
+   "p": 0.0942,
+   "excess_drop_top2": -0.586,
+   "win_rate": 0.3372
+  }
+ ],
+ "rule": "초과가 1~N 전 구간 양수인 최대 N (바닥 1·천장 10) · robust는 상위2 제거 후에도 양수",
+ "caveat": "어떤 N도 통계적으로 검증되지 않았다(최선 p≈0.14). 이 깊이는 '최적'이 아니라 '이 아래는 실측상 유니버스보다 낫지 않다'는 선이다.",
+ "best_p": 0.2761
+}
