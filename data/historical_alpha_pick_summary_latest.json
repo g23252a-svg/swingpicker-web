@@ -1,10 +1,56 @@
 {
   "asof_file": "recommend_latest.csv",
-  "official_buy_count": 0,
-  "alpha_pick_count": 0,
-  "near_candidate_count": 0,
-  "near_candidates": [],
-  "rule_pass_count": 0,
+  "official_buy_count": 1,
+  "alpha_pick_count": 1,
+  "near_candidate_count": 3,
+  "near_candidates": [
+    {
+      "종목코드": "267260",
+      "종목명": "HD현대일렉트릭",
+      "HISTORICAL_ALPHA_SCORE": 55.7,
+      "TIMING_SCORE": 100.0,
+      "외인순매수": 6874,
+      "RR_NOW_TP1": 0.19,
+      "FINAL_SCORE": 78.0,
+      "VWAP_GAP": -4.64,
+      "POC_GAP": 13.13,
+      "STRUCT_SCORE": 56.0,
+      "ENTRY_RISK_LEVEL": "GREEN",
+      "ROUTE": "OVERHEAT",
+      "MARKET_BREADTH": 30.4
+    },
+    {
+      "종목코드": "068270",
+      "종목명": "셀트리온",
+      "HISTORICAL_ALPHA_SCORE": 55.5,
+      "TIMING_SCORE": 79.1,
+      "외인순매수": 17017,
+      "RR_NOW_TP1": 0.89,
+      "FINAL_SCORE": 70.3,
+      "VWAP_GAP": 12.62,
+      "POC_GAP": 25.19,
+      "STRUCT_SCORE": 61.5,
+      "ENTRY_RISK_LEVEL": "GREEN",
+      "ROUTE": "WAIT",
+      "MARKET_BREADTH": 30.4
+    },
+    {
+      "종목코드": "298040",
+      "종목명": "효성중공업",
+      "HISTORICAL_ALPHA_SCORE": 53.0,
+      "TIMING_SCORE": 79.7,
+      "외인순매수": 21000,
+      "RR_NOW_TP1": 0.2,
+      "FINAL_SCORE": 69.0,
+      "VWAP_GAP": -1.38,
+      "POC_GAP": -24.55,
+      "STRUCT_SCORE": 58.4,
+      "ENTRY_RISK_LEVEL": "GREEN",
+      "ROUTE": "OVERHEAT",
+      "MARKET_BREADTH": 30.4
+    }
+  ],
+  "rule_pass_count": 14,
   "rr_floor": 1.2,
   "rule_source": "FALLBACK",
   "selected_rule": {
@@ -22,13 +68,35 @@
     "win_test": null,
     "ret_test": null,
     "oos_pass": false,
-    "baseline_test": 33.5
+    "baseline_test": 33.9
   },
-  "baseline_train": 29.5,
-  "baseline_test": 33.5,
+  "baseline_train": 30.6,
+  "baseline_test": 33.9,
   "oos_rules_found": 0,
   "total_rules_evaluated": 0,
-  "alpha_picks": [],
+  "alpha_picks": [
+    {
+      "종목코드": "178320",
+      "종목명": "서진시스템",
+      "HISTORICAL_ALPHA_SCORE": 43.2,
+      "TIMING_SCORE": 61.7,
+      "외인순매수": 2965,
+      "RR_NOW_TP1": 1.84,
+      "FINAL_SCORE": 60.6,
+      "VWAP_GAP": -1.45,
+      "POC_GAP": -4.3,
+      "STRUCT_SCORE": 59.6,
+      "ENTRY_RISK_LEVEL": "GREEN",
+      "ROUTE": "OVERHEAT",
+      "MARKET_BREADTH": 30.4,
+      "HISTORICAL_ALPHA_RULE_ID": "FALLBACK_T55_FRG_POC90",
+      "HISTORICAL_ALPHA_RULE_DESC": "TIMING>=55 + 외인순매수>0 + POC<=90 + 위험가드",
+      "HISTORICAL_ALPHA_WIN_RATE": null,
+      "HISTORICAL_ALPHA_AVG_RET": null,
+      "HISTORICAL_ALPHA_N": null,
+      "HISTORICAL_ALPHA_OOS_PASS": false
+    }
+  ],
   "backtest_method": "내일시가진입 TP+8/SL-4 5일, train/test OOS 검증",
   "disclaimer": "공식 신규매수 아님. OOS 검증 통과한 과거 통계 기반 기대값 후보(승률 37% 내외·baseline 33% 대비 +EV·RR로 버는 구조). 70% 적중 아님."
 }

@@ -2,22 +2,22 @@
  "ok": true,
  "horizon_bdays": 5,
  "lookback_days": 60,
- "n_days_used": 55,
+ "n_days_used": 56,
  "axes": {
   "STRUCT_SCORE": {
-   "n_days": 55,
-   "mean_ic": -0.0336,
-   "t_stat": -1.52,
+   "n_days": 56,
+   "mean_ic": -0.0062,
+   "t_stat": -0.26,
    "orientation": 1,
-   "pct_positive": 0.491,
+   "pct_positive": 0.571,
    "verdict": "무신호"
   },
   "TIMING_SCORE": {
-   "n_days": 55,
-   "mean_ic": 0.0128,
-   "t_stat": 0.66,
+   "n_days": 56,
+   "mean_ic": 0.0136,
+   "t_stat": 0.64,
    "orientation": 1,
-   "pct_positive": 0.564,
+   "pct_positive": 0.625,
    "verdict": "무신호"
   },
   "AI_SCORE": {
@@ -25,28 +25,28 @@
    "verdict": "표본부족"
   },
   "FINAL_SCORE": {
-   "n_days": 55,
-   "mean_ic": -0.0073,
-   "t_stat": -0.35,
+   "n_days": 56,
+   "mean_ic": 0.0118,
+   "t_stat": 0.52,
    "orientation": 1,
-   "pct_positive": 0.509,
+   "pct_positive": 0.571,
    "verdict": "무신호"
   },
   "ELITE_SCORE": {
-   "n_days": 55,
-   "mean_ic": -0.0023,
-   "t_stat": -0.16,
+   "n_days": 56,
+   "mean_ic": 0.014,
+   "t_stat": 0.85,
    "orientation": 1,
-   "pct_positive": 0.582,
+   "pct_positive": 0.571,
    "verdict": "무신호"
   },
   "POC_GAP": {
-   "n_days": 55,
-   "mean_ic": -0.0389,
-   "t_stat": -2.29,
+   "n_days": 56,
+   "mean_ic": -0.035,
+   "t_stat": -1.67,
    "orientation": -1,
-   "pct_positive": 0.382,
-   "verdict": "유효"
+   "pct_positive": 0.411,
+   "verdict": "무신호"
   }
  },
  "warnings": []

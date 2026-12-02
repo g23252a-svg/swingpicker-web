@@ -9017,5 +9017,28 @@
       "002990_20261119_WARN_DRAWDOWN_20261124",
       "002990_20261119_STOP_HIT_20261125"
     ]
+  },
+  {
+    "code": "034230",
+    "name": "파라다이스",
+    "entry_ymd": "20261124",
+    "entry_px": 10900.0,
+    "qty": 0,
+    "stop_px": 10020.0,
+    "stop_px_initial": 10020.0,
+    "take_px1": 11980.0,
+    "take_px2": 12310.0,
+    "trailing_high": 12050.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261202",
+    "last_close_px": 9560.0,
+    "unrealized_pnl_pct": -12.29,
+    "realized_pnl_pct": -12.29,
+    "close_ymd": "20261202",
+    "close_px": 9560.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "034230_20261124_STOP_HIT_20261202"
+    ]
   }
 ]

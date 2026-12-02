@@ -705,3 +705,11 @@
 20261103,064260,다날,True,False,True,False,BUY,90.0,11.6,11.6,9.8,CARRY,1.8,0.0,-25.69,-15.73,GREEN,recommend_20261103.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261103,055550,신한지주,True,False,True,False,BUY,80.0,6.4,6.4,5.6,WAIT,1.13,0.0,-16.9,-20.65,GREEN,recommend_20261103.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261103,090360,로보스타,True,False,True,False,BUY,70.0,1.6,1.6,1.5,CARRY,2.9,0.0,-28.94,-38.77,GREEN,recommend_20261103.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,271560,오리온,True,True,False,True,BUY,90.0,6.0,6.0,5.1,WAIT,2.4,0.0,-1.37,-0.95,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261202,035250,강원랜드,True,False,True,False,BUY,90.0,21.0,21.0,17.0,ARMED,1.74,0.0,-3.27,-4.25,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,003030,세아제강지주,True,False,True,False,BUY,90.0,46.3,46.3,31.1,ATTACK,1.84,0.0,-0.71,1.84,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,023530,롯데쇼핑,True,False,True,False,BUY,90.0,16.5,16.5,13.6,WAIT,2.04,0.0,-18.03,-24.01,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,161390,한국타이어앤테크놀로지,True,False,True,False,BUY,90.0,19.7,19.7,16.0,ARMED,2.41,0.0,-5.53,-9.19,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,033780,KT&G,True,False,True,False,BUY,80.0,14.1,14.1,11.8,WAIT,1.14,0.0,-5.71,-2.47,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,037710,광주신세계,True,False,True,False,AVOID,0.0,48.6,48.6,31.6,ATTACK,1.03,0.0,1.57,-18.42,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261202,032640,LG유플러스,True,False,True,False,AVOID,0.0,18.6,18.6,15.2,WAIT,1.08,0.0,-2.57,-2.42,GREEN,recommend_20261202.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY

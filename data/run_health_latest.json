@@ -1,8 +1,7 @@
 {
-  "trade_ymd": "20261130",
+  "trade_ymd": "20261202",
   "status": "DEGRADED",
   "reasons": [
-    "FLOW_ZERO",
     "NEWS_OFF"
   ],
   "warnings": [],
@@ -10,23 +9,23 @@
   "checks": {
     "MCAP": true,
     "BENCH": true,
-    "FLOW_ZERO": false,
+    "FLOW": true,
     "NEWS_OFF": false,
     "SECTOR": true,
     "TP_MONOTONIC": true
   },
-  "confidence_score": 75.0,
+  "confidence_score": 90.0,
   "max_allowed_route": "ARMED",
   "macro_risk": "NORMAL",
-  "market_breadth": 88.1,
+  "market_breadth": 30.4,
   "axis_status": {
     "MCAP": "OK",
     "BENCH": "OK",
-    "FLOW": "FAILED_ZERO_FILLED",
+    "FLOW": "OK",
     "NEWS": "DISABLED",
     "SECTOR": "OK",
     "ML": "OK",
     "TRIGGER": "OK"
   },
-  "fallback_count": 1
+  "fallback_count": 0
 }
