@@ -9040,5 +9040,29 @@
     "alerted_events": [
       "034230_20261124_STOP_HIT_20261202"
     ]
+  },
+  {
+    "code": "069960",
+    "name": "현대백화점",
+    "entry_ymd": "20261123",
+    "entry_px": 90100.0,
+    "qty": 0,
+    "stop_px": 82800.0,
+    "stop_px_initial": 82800.0,
+    "take_px1": 102000.0,
+    "take_px2": 111200.0,
+    "trailing_high": 96800.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261204",
+    "last_close_px": 81300.0,
+    "unrealized_pnl_pct": -9.77,
+    "realized_pnl_pct": -9.77,
+    "close_ymd": "20261204",
+    "close_px": 81300.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "069960_20261123_WARN_DRAWDOWN_20261127",
+      "069960_20261123_STOP_HIT_20261204"
+    ]
   }
 ]

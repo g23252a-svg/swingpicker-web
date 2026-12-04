@@ -1,5 +1,5 @@
 {
- "trained_ymd": "20261202",
+ "trained_ymd": "20261204",
  "n_features": 106,
  "features": [
   "거래대금(억원)",
@@ -111,12 +111,12 @@
  ],
  "ok": true,
  "validated": true,
- "oos_days": 135,
- "oos_rows": 44112,
- "mean_ic": 0.0717,
- "ic_t": 3.78,
- "auc": 0.5272,
- "q5q1_spread_pct": 1.213,
+ "oos_days": 137,
+ "oos_rows": 44731,
+ "mean_ic": 0.0711,
+ "ic_t": 3.76,
+ "auc": 0.5267,
+ "q5q1_spread_pct": 1.192,
  "gate": {
   "min_ic_t": 2.0,
   "min_auc": 0.52,
@@ -125,63 +125,63 @@
  "calibration": [
   {
    "decile": 0,
-   "n": 4337,
-   "win_rate": 0.3523,
-   "avg_fwd_pct": -3.795
+   "n": 4399,
+   "win_rate": 0.3503,
+   "avg_fwd_pct": -3.681
   },
   {
    "decile": 1,
-   "n": 4403,
-   "win_rate": 0.3595,
-   "avg_fwd_pct": -2.843
+   "n": 4463,
+   "win_rate": 0.3697,
+   "avg_fwd_pct": -2.478
   },
   {
    "decile": 2,
-   "n": 4419,
-   "win_rate": 0.3566,
-   "avg_fwd_pct": -3.036
+   "n": 4480,
+   "win_rate": 0.36,
+   "avg_fwd_pct": -2.752
   },
   {
    "decile": 3,
-   "n": 4406,
-   "win_rate": 0.3541,
-   "avg_fwd_pct": -2.758
+   "n": 4470,
+   "win_rate": 0.3727,
+   "avg_fwd_pct": -2.479
   },
   {
    "decile": 4,
-   "n": 4389,
-   "win_rate": 0.3598,
-   "avg_fwd_pct": -2.6
+   "n": 4451,
+   "win_rate": 0.3617,
+   "avg_fwd_pct": -2.551
   },
   {
    "decile": 5,
-   "n": 4435,
-   "win_rate": 0.3714,
-   "avg_fwd_pct": -2.54
+   "n": 4495,
+   "win_rate": 0.3735,
+   "avg_fwd_pct": -2.501
   },
   {
    "decile": 6,
-   "n": 4417,
-   "win_rate": 0.3749,
-   "avg_fwd_pct": -2.292
+   "n": 4483,
+   "win_rate": 0.377,
+   "avg_fwd_pct": -2.078
   },
   {
    "decile": 7,
-   "n": 4408,
-   "win_rate": 0.3804,
-   "avg_fwd_pct": -2.072
+   "n": 4467,
+   "win_rate": 0.3855,
+   "avg_fwd_pct": -1.795
   },
   {
    "decile": 8,
-   "n": 4414,
-   "win_rate": 0.3813,
-   "avg_fwd_pct": -2.062
+   "n": 4476,
+   "win_rate": 0.389,
+   "avg_fwd_pct": -1.77
   },
   {
    "decile": 9,
-   "n": 4484,
-   "win_rate": 0.3903,
-   "avg_fwd_pct": -1.654
+   "n": 4547,
+   "win_rate": 0.4025,
+   "avg_fwd_pct": -1.451
   }
  ],
  "validation_scheme": "purged_label_end_v1",
@@ -234,7 +234,7 @@
    "train_last_anchor": "20260918",
    "train_last_label_end": "20260930",
    "train_days": 133,
-   "purged_rows": 1908
+   "purged_rows": 1909
   },
   {
    "test_month": "202611",
