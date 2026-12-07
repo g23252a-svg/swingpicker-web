@@ -1,7 +1,8 @@
 {
-  "trade_ymd": "20261204",
+  "trade_ymd": "20261207",
   "status": "DEGRADED",
   "reasons": [
+    "FLOW_ZERO",
     "NEWS_OFF"
   ],
   "warnings": [],
@@ -9,23 +10,23 @@
   "checks": {
     "MCAP": true,
     "BENCH": true,
-    "FLOW": true,
+    "FLOW_ZERO": false,
     "NEWS_OFF": false,
     "SECTOR": true,
     "TP_MONOTONIC": true
   },
-  "confidence_score": 90.0,
+  "confidence_score": 75.0,
   "max_allowed_route": "ARMED",
-  "macro_risk": "NORMAL",
-  "market_breadth": 13.7,
+  "macro_risk": "CAUTION",
+  "market_breadth": 52.1,
   "axis_status": {
     "MCAP": "OK",
     "BENCH": "OK",
-    "FLOW": "OK",
+    "FLOW": "FAILED_ZERO_FILLED",
     "NEWS": "DISABLED",
     "SECTOR": "OK",
     "ML": "OK",
     "TRIGGER": "OK"
   },
-  "fallback_count": 0
+  "fallback_count": 1
 }
