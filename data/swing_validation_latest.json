@@ -1,7 +1,7 @@
 {
   "validated": false,
   "trade_validated": false,
-  "outcome_coverage": 0.9952385676024204,
+  "outcome_coverage": 0.9955857553814106,
   "unresolved_selected": 3,
   "return_scope": "관측 가능한 선택 코호트 평균; 미확정 결과가 있으면 검증 실패",
   "oos_days": 64,
@@ -9,75 +9,75 @@
   "pick_rows": 320,
   "period_start": "20260824",
   "period_end": "20261130",
-  "auc": 0.5392347352825393,
-  "brier": 0.259821918764543,
-  "baseline_brier": 0.25377923594831797,
-  "calibration_error": 0.17327261131778102,
+  "auc": 0.5379283771822244,
+  "brier": 0.2596165568893506,
+  "baseline_brier": 0.25375495508945783,
+  "calibration_error": 0.17389123789989966,
   "calibration_bins": [
     {
-      "n": 2499,
-      "predicted": 0.07619893809423171,
-      "observed": 0.21992145109507263
+      "n": 2426,
+      "predicted": 0.07617416926935937,
+      "observed": 0.21378636961009673
     },
     {
-      "n": 3258,
-      "predicted": 0.13572548750517682,
-      "observed": 0.4370579817008694
+      "n": 3358,
+      "predicted": 0.13589292730563673,
+      "observed": 0.4370837689258855
     },
     {
-      "n": 387,
-      "predicted": 0.23013437596623978,
-      "observed": 0.7004180982711653
+      "n": 344,
+      "predicted": 0.23031727105783056,
+      "observed": 0.7013304074198901
     },
     {
-      "n": 746,
-      "predicted": 0.3601762243231002,
-      "observed": 0.4139748920985688
+      "n": 705,
+      "predicted": 0.36239292543138385,
+      "observed": 0.44650444705430753
     },
     {
-      "n": 8210,
-      "predicted": 0.4488177756943168,
-      "observed": 0.3228855684414878
+      "n": 8295,
+      "predicted": 0.44964210873466,
+      "observed": 0.32401717283633175
     },
     {
-      "n": 3060,
-      "predicted": 0.5443221342124692,
-      "observed": 0.4124105649464124
+      "n": 3110,
+      "predicted": 0.5448247161708573,
+      "observed": 0.407567343657402
     },
     {
-      "n": 1544,
-      "predicted": 0.6408993838803614,
-      "observed": 0.44674748273552267
+      "n": 1518,
+      "predicted": 0.6402306264815167,
+      "observed": 0.44374348626698135
     },
     {
-      "n": 335,
-      "predicted": 0.7337761109003806,
-      "observed": 0.39334926602622355
+      "n": 300,
+      "predicted": 0.732585772436443,
+      "observed": 0.40583590982957657
     },
     {
-      "n": 27,
-      "predicted": 0.817441469966695,
-      "observed": 0.37432752132304004
+      "n": 17,
+      "predicted": 0.8178484478163636,
+      "observed": 0.29774729305692993
     }
   ],
-  "hit_rate": 0.3765625,
-  "universe_hit_rate": 0.3646756080755245,
-  "hit_lift": 0.01188689192447549,
-  "net_return_mean": -0.00481563371794963,
-  "universe_net_return_mean": -0.006664464327975345,
+  "hit_rate": 0.37031250000000004,
+  "universe_hit_rate": 0.3645752038737303,
+  "hit_lift": 0.005737296126269657,
+  "net_return_mean": -0.006624397006141293,
+  "universe_net_return_mean": -0.00667891041430131,
   "net_return_ci95": [
-    -0.018471612532127243,
-    0.008578805129070312
+    -0.021493956669089428,
+    0.00692776117297956
   ],
-  "excess_return_mean": 0.0018488306100257132,
+  "excess_return_mean": 5.451340816001616e-05,
   "excess_return_ci95": [
-    -0.012555834784318138,
-    0.01782531636362826
+    -0.01688608185343557,
+    0.017631715080004547
   ],
   "cost_sensitivity": {
-    "20": -0.00381563371794963,
-    "30": -0.00481563371794963,
-    "40": -0.00581563371794963
+    "20": -0.005624397006141293,
+    "30": -0.006624397006141293,
+    "40": -0.007624397006141293
   },
   "trade_checks": {
     "net_ci_positive": false,
@@ -94,17 +94,17 @@
   },
   "reason": "검증 미달: outcome_coverage, brier_skill, top5_hit_lift, calibration",
   "label_quality": {
-    "complete": 39053,
-    "stopped": 33530,
-    "immature": 1049,
-    "missing_bar": 266,
-    "missing_entry": 227,
+    "complete": 39063,
+    "stopped": 33532,
+    "immature": 1397,
+    "missing_bar": 257,
+    "missing_entry": 224,
     "price_discontinuity": 43,
     "unfillable_lower_limit": 8,
     "unfillable_upper_limit": 6
   },
   "version": "swing_net_profit_v1",
-  "asof": "20261207",
+  "asof": "20261208",
   "target_definition": "익일 시가 진입·최대 5거래일 보유·손절 및 비용 후 수익",
   "policy": {
     "min_train_days": 60,
@@ -193,6 +193,6 @@
     "calibration_days": 15,
     "train_label_available": "2026-11-09 00:00:00",
     "calibration_start": "2026-11-10 00:00:00",
-    "calibration_label_available": "2026-12-07 00:00:00"
+    "calibration_label_available": "2026-12-08 00:00:00"
   }
 }

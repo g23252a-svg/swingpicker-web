@@ -22,10 +22,10 @@
     "win_test": null,
     "ret_test": null,
     "oos_pass": false,
-    "baseline_test": 34.7
+    "baseline_test": 35.2
   },
-  "baseline_train": 30.3,
-  "baseline_test": 34.7,
+  "baseline_train": 29.9,
+  "baseline_test": 35.2,
   "oos_rules_found": 0,
   "total_rules_evaluated": 0,
   "alpha_picks": [],

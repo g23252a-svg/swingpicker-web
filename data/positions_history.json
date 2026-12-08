@@ -9137,5 +9137,29 @@
       "356680_20260804_TP1_HIT_20261207",
       "356680_20260804_TP2_HIT_20261207"
     ]
+  },
+  {
+    "code": "003030",
+    "name": "세아제강지주",
+    "entry_ymd": "20261109",
+    "entry_px": 99900.0,
+    "qty": 0,
+    "stop_px": 91900.0,
+    "stop_px_initial": 91900.0,
+    "take_px1": 118800.0,
+    "take_px2": 123000.0,
+    "trailing_high": 129900.0,
+    "status": "CLOSED_TP",
+    "last_check_ymd": "20261208",
+    "last_close_px": 131000.0,
+    "unrealized_pnl_pct": 31.13,
+    "realized_pnl_pct": 31.13,
+    "close_ymd": "20261208",
+    "close_px": 131000.0,
+    "close_reason": "TP2_HIT",
+    "alerted_events": [
+      "003030_20261109_TP1_HIT_20261208",
+      "003030_20261109_TP2_HIT_20261208"
+    ]
   }
 ]

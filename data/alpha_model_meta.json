@@ -1,5 +1,5 @@
 {
- "trained_ymd": "20261207",
+ "trained_ymd": "20261208",
  "n_features": 106,
  "features": [
   "거래대금(억원)",
@@ -111,12 +111,12 @@
  ],
  "ok": true,
  "validated": true,
- "oos_days": 138,
- "oos_rows": 45033,
- "mean_ic": 0.0774,
- "ic_t": 4.04,
- "auc": 0.5276,
- "q5q1_spread_pct": 1.51,
+ "oos_days": 139,
+ "oos_rows": 45324,
+ "mean_ic": 0.0641,
+ "ic_t": 3.4,
+ "auc": 0.5271,
+ "q5q1_spread_pct": 1.178,
  "gate": {
   "min_ic_t": 2.0,
   "min_auc": 0.52,
@@ -125,63 +125,63 @@
  "calibration": [
   {
    "decile": 0,
-   "n": 4428,
-   "win_rate": 0.3523,
-   "avg_fwd_pct": -3.753
+   "n": 4457,
+   "win_rate": 0.3556,
+   "avg_fwd_pct": -3.649
   },
   {
    "decile": 1,
-   "n": 4494,
-   "win_rate": 0.3596,
-   "avg_fwd_pct": -2.811
+   "n": 4522,
+   "win_rate": 0.3695,
+   "avg_fwd_pct": -2.535
   },
   {
    "decile": 2,
-   "n": 4510,
-   "win_rate": 0.3747,
-   "avg_fwd_pct": -2.352
+   "n": 4539,
+   "win_rate": 0.3684,
+   "avg_fwd_pct": -2.314
   },
   {
    "decile": 3,
-   "n": 4499,
-   "win_rate": 0.3576,
-   "avg_fwd_pct": -2.673
+   "n": 4529,
+   "win_rate": 0.3632,
+   "avg_fwd_pct": -2.477
   },
   {
    "decile": 4,
-   "n": 4483,
-   "win_rate": 0.3658,
-   "avg_fwd_pct": -2.348
+   "n": 4511,
+   "win_rate": 0.3691,
+   "avg_fwd_pct": -2.501
   },
   {
    "decile": 5,
-   "n": 4526,
-   "win_rate": 0.3727,
-   "avg_fwd_pct": -2.327
+   "n": 4553,
+   "win_rate": 0.3745,
+   "avg_fwd_pct": -2.21
   },
   {
    "decile": 6,
-   "n": 4511,
-   "win_rate": 0.382,
-   "avg_fwd_pct": -2.065
+   "n": 4543,
+   "win_rate": 0.3887,
+   "avg_fwd_pct": -2.016
   },
   {
    "decile": 7,
-   "n": 4498,
-   "win_rate": 0.3917,
-   "avg_fwd_pct": -1.809
+   "n": 4525,
+   "win_rate": 0.3859,
+   "avg_fwd_pct": -1.992
   },
   {
    "decile": 8,
-   "n": 4506,
-   "win_rate": 0.3904,
-   "avg_fwd_pct": -1.487
+   "n": 4536,
+   "win_rate": 0.386,
+   "avg_fwd_pct": -1.933
   },
   {
    "decile": 9,
-   "n": 4578,
-   "win_rate": 0.4091,
-   "avg_fwd_pct": -1.508
+   "n": 4609,
+   "win_rate": 0.404,
+   "avg_fwd_pct": -1.319
   }
  ],
  "validation_scheme": "purged_label_end_v1",
