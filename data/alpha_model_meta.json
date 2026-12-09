@@ -1,5 +1,5 @@
 {
- "trained_ymd": "20261208",
+ "trained_ymd": "20261209",
  "n_features": 106,
  "features": [
   "거래대금(억원)",
@@ -112,11 +112,11 @@
  "ok": true,
  "validated": true,
  "oos_days": 139,
- "oos_rows": 45324,
- "mean_ic": 0.0641,
- "ic_t": 3.4,
- "auc": 0.5271,
- "q5q1_spread_pct": 1.178,
+ "oos_rows": 45332,
+ "mean_ic": 0.0771,
+ "ic_t": 4.06,
+ "auc": 0.5256,
+ "q5q1_spread_pct": 1.446,
  "gate": {
   "min_ic_t": 2.0,
   "min_auc": 0.52,
@@ -125,63 +125,63 @@
  "calibration": [
   {
    "decile": 0,
-   "n": 4457,
-   "win_rate": 0.3556,
-   "avg_fwd_pct": -3.649
+   "n": 4460,
+   "win_rate": 0.3538,
+   "avg_fwd_pct": -3.839
   },
   {
    "decile": 1,
    "n": 4522,
-   "win_rate": 0.3695,
-   "avg_fwd_pct": -2.535
+   "win_rate": 0.3631,
+   "avg_fwd_pct": -2.573
   },
   {
    "decile": 2,
-   "n": 4539,
-   "win_rate": 0.3684,
-   "avg_fwd_pct": -2.314
+   "n": 4541,
+   "win_rate": 0.3649,
+   "avg_fwd_pct": -2.528
   },
   {
    "decile": 3,
-   "n": 4529,
-   "win_rate": 0.3632,
-   "avg_fwd_pct": -2.477
+   "n": 4528,
+   "win_rate": 0.3659,
+   "avg_fwd_pct": -2.548
   },
   {
    "decile": 4,
-   "n": 4511,
-   "win_rate": 0.3691,
-   "avg_fwd_pct": -2.501
+   "n": 4513,
+   "win_rate": 0.3669,
+   "avg_fwd_pct": -2.562
   },
   {
    "decile": 5,
-   "n": 4553,
-   "win_rate": 0.3745,
-   "avg_fwd_pct": -2.21
+   "n": 4554,
+   "win_rate": 0.3731,
+   "avg_fwd_pct": -2.326
   },
   {
    "decile": 6,
-   "n": 4543,
-   "win_rate": 0.3887,
-   "avg_fwd_pct": -2.016
+   "n": 4542,
+   "win_rate": 0.3873,
+   "avg_fwd_pct": -1.846
   },
   {
    "decile": 7,
-   "n": 4525,
-   "win_rate": 0.3859,
-   "avg_fwd_pct": -1.992
+   "n": 4527,
+   "win_rate": 0.3886,
+   "avg_fwd_pct": -1.741
   },
   {
    "decile": 8,
    "n": 4536,
-   "win_rate": 0.386,
-   "avg_fwd_pct": -1.933
+   "win_rate": 0.3896,
+   "avg_fwd_pct": -1.668
   },
   {
    "decile": 9,
    "n": 4609,
-   "win_rate": 0.404,
-   "avg_fwd_pct": -1.319
+   "win_rate": 0.4112,
+   "avg_fwd_pct": -1.321
   }
  ],
  "validation_scheme": "purged_label_end_v1",
@@ -218,7 +218,7 @@
    "train_last_anchor": "20260723",
    "train_last_label_end": "20260731",
    "train_days": 95,
-   "purged_rows": 1605
+   "purged_rows": 1607
   },
   {
    "test_month": "202609",

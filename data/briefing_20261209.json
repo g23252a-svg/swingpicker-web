@@ -1,0 +1,24 @@
+{
+  "trade_date": "20261209",
+  "generated_at": "2026-12-10 07:07:19",
+  "count": 1,
+  "stocks": [
+    {
+      "rank": 1,
+      "code": "483650",
+      "name": "달바글로벌",
+      "route": "ATTACK",
+      "score": 36.6,
+      "close": 132300,
+      "entry": 132300,
+      "stop": 123600,
+      "target1": 152900,
+      "target2": 235500,
+      "est_win_rate": 0.43,
+      "rr": 2.4,
+      "sector": "화학·소재",
+      "market": "KOSPI",
+      "url": "https://ldyprotrader.com/stock/483650"
+    }
+  ]
+}
