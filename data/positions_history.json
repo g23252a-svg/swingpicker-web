@@ -9161,5 +9161,78 @@
       "003030_20261109_TP1_HIT_20261208",
       "003030_20261109_TP2_HIT_20261208"
     ]
+  },
+  {
+    "code": "121600",
+    "name": "나노신소재",
+    "entry_ymd": "20261110",
+    "entry_px": 63600.0,
+    "qty": 0,
+    "stop_px": 58500.0,
+    "stop_px_initial": 58500.0,
+    "take_px1": 76000.0,
+    "take_px2": 77600.0,
+    "trailing_high": 81700.0,
+    "status": "CLOSED_TP",
+    "last_check_ymd": "20261214",
+    "last_close_px": 84300.0,
+    "unrealized_pnl_pct": 32.55,
+    "realized_pnl_pct": 32.55,
+    "close_ymd": "20261214",
+    "close_px": 84300.0,
+    "close_reason": "TP2_HIT",
+    "alerted_events": [
+      "121600_20261110_WARN_DRAWDOWN_20261120",
+      "121600_20261110_WARN_DRAWDOWN_20261123",
+      "121600_20261110_TP1_HIT_20261130",
+      "121600_20261110_TP1_HIT_20261214",
+      "121600_20261110_TP2_HIT_20261214"
+    ]
+  },
+  {
+    "code": "024110",
+    "name": "기업은행",
+    "entry_ymd": "20261208",
+    "entry_px": 19260.0,
+    "qty": 0,
+    "stop_px": 18380.0,
+    "stop_px_initial": 18380.0,
+    "take_px1": 20250.0,
+    "take_px2": 21050.0,
+    "trailing_high": 19570.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261214",
+    "last_close_px": 17670.0,
+    "unrealized_pnl_pct": -8.26,
+    "realized_pnl_pct": -8.26,
+    "close_ymd": "20261214",
+    "close_px": 17670.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "024110_20261208_STOP_HIT_20261214"
+    ]
+  },
+  {
+    "code": "032820",
+    "name": "우리기술",
+    "entry_ymd": "20261208",
+    "entry_px": 8920.0,
+    "qty": 0,
+    "stop_px": 8200.0,
+    "stop_px_initial": 8200.0,
+    "take_px1": 9940.0,
+    "take_px2": 10270.0,
+    "trailing_high": 9030.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261214",
+    "last_close_px": 8050.0,
+    "unrealized_pnl_pct": -9.75,
+    "realized_pnl_pct": -9.75,
+    "close_ymd": "20261214",
+    "close_px": 8050.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "032820_20261208_STOP_HIT_20261214"
+    ]
   }
 ]

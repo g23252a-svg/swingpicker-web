@@ -1,43 +1,43 @@
 {
   "validated": false,
   "trade_validated": false,
-  "outcome_coverage": 0.995403198200401,
+  "outcome_coverage": 0.9918961186673617,
   "unresolved_selected": 3,
   "return_scope": "관측 가능한 선택 코호트 평균; 미확정 결과가 있으면 검증 실패",
-  "oos_days": 65,
-  "oos_rows": 20449,
-  "pick_rows": 325,
+  "oos_days": 67,
+  "oos_rows": 21101,
+  "pick_rows": 335,
   "period_start": "20260824",
-  "period_end": "20261202",
-  "auc": 0.536414614993044,
-  "brier": 0.25933767925384216,
-  "baseline_brier": 0.25362359198114276,
-  "calibration_error": 0.17237250543542246,
+  "period_end": "20261207",
+  "auc": 0.5323752608930602,
+  "brier": 0.2607951406117159,
+  "baseline_brier": 0.25436925377826036,
+  "calibration_error": 0.1745977833485327,
   "calibration_bins": [
     {
-      "n": 2426,
-      "predicted": 0.07617429887191056,
-      "observed": 0.21378636961009673
+      "n": 2437,
+      "predicted": 0.07621233491383585,
+      "observed": 0.21404059758449967
     },
     {
-      "n": 3359,
-      "predicted": 0.1359144559661004,
-      "observed": 0.43694719144042615
+      "n": 3557,
+      "predicted": 0.13666274111736718,
+      "observed": 0.4337861533685701
     },
     {
-      "n": 411,
-      "predicted": 0.2369799015034042,
-      "observed": 0.6272778116715525
+      "n": 653,
+      "predicted": 0.24247158747377368,
+      "observed": 0.6020340855202618
     },
     {
-      "n": 915,
-      "predicted": 0.35558447777016505,
-      "observed": 0.44578996839687623
+      "n": 1034,
+      "predicted": 0.3552442784707282,
+      "observed": 0.45738566253287904
     },
     {
-      "n": 8300,
-      "predicted": 0.4496320636597713,
-      "observed": 0.3242034426978416
+      "n": 8305,
+      "predicted": 0.4496022968649933,
+      "observed": 0.324409528731471
     },
     {
       "n": 3109,
@@ -60,24 +60,24 @@
       "observed": 0.29774729305692993
     }
   ],
-  "hit_rate": 0.37384615384615394,
-  "universe_hit_rate": 0.3650827221283042,
-  "hit_lift": 0.00876343171784961,
-  "net_return_mean": -0.005953753618013049,
-  "universe_net_return_mean": -0.006668507688894607,
+  "hit_rate": 0.3835820895522389,
+  "universe_hit_rate": 0.3688197910159537,
+  "hit_lift": 0.014762298536285086,
+  "net_return_mean": -0.005051694861766241,
+  "universe_net_return_mean": -0.006140550612101314,
   "net_return_ci95": [
-    -0.01995923324272114,
-    0.007174303255197164
+    -0.018738810035022653,
+    0.008002989292467982
   ],
-  "excess_return_mean": 0.0007147540708815575,
+  "excess_return_mean": 0.0010888557503350726,
   "excess_return_ci95": [
-    -0.013415912352286868,
-    0.017018412213437764
+    -0.013078229878342635,
+    0.015605197101733014
   ],
   "cost_sensitivity": {
-    "20": -0.004953753618013049,
-    "30": -0.005953753618013049,
-    "40": -0.006953753618013049
+    "20": -0.004051694861766241,
+    "30": -0.005051694861766241,
+    "40": -0.006051694861766241
   },
   "trade_checks": {
     "net_ci_positive": false,
@@ -94,17 +94,17 @@
   },
   "reason": "검증 미달: outcome_coverage, brier_skill, top5_hit_lift, calibration",
   "label_quality": {
-    "complete": 39276,
-    "stopped": 33644,
-    "immature": 1419,
-    "missing_bar": 256,
-    "missing_entry": 227,
+    "complete": 39756,
+    "stopped": 33807,
+    "immature": 1037,
+    "missing_bar": 333,
+    "missing_entry": 229,
     "price_discontinuity": 43,
     "unfillable_lower_limit": 8,
     "unfillable_upper_limit": 6
   },
   "version": "swing_net_profit_v1",
-  "asof": "20261209",
+  "asof": "20261214",
   "target_definition": "익일 시가 진입·최대 5거래일 보유·손절 및 비용 후 수익",
   "policy": {
     "min_train_days": 60,
@@ -178,7 +178,7 @@
       "cal_start": "20261104",
       "cal_label_end": "20261124",
       "test_start": "20261125",
-      "test_end": "20261202"
+      "test_end": "20261207"
     }
   ],
   "execution_definition": "익일 시가 진입→5번째 보유 거래일 종가, -8% 손절·갭 체결·비용 반영",
@@ -189,10 +189,10 @@
     "시가 체결 가정, 거래비용·슬리피지 왕복0.3% 시나리오"
   ],
   "live_fit": {
-    "train_days": 165,
+    "train_days": 167,
     "calibration_days": 15,
-    "train_label_available": "2026-11-10 00:00:00",
-    "calibration_start": "2026-11-11 00:00:00",
-    "calibration_label_available": "2026-12-09 00:00:00"
+    "train_label_available": "2026-11-12 00:00:00",
+    "calibration_start": "2026-11-13 00:00:00",
+    "calibration_label_available": "2026-12-14 00:00:00"
   }
 }

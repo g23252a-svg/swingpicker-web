@@ -1,0 +1,112 @@
+{
+  "trade_ymd": "20261214",
+  "top_pick_count": 6,
+  "top_pick_by_type": {
+    "ALPHA": 6
+  },
+  "avg_elite": 20.0,
+  "avg_rr": 2.45,
+  "min_rr": 1.08,
+  "rr_lt_1_count": 0,
+  "avg_balance": 33.9,
+  "avg_win_rate": 0.407,
+  "est_win_rate_method": "ELITE_SCORE",
+  "est_win_rate_mode": "MATURE",
+  "est_win_rate_n": 21350,
+  "routes": {
+    "WAIT": 3,
+    "ATTACK": 3
+  },
+  "picks": [
+    {
+      "종목코드": "088350",
+      "종목명": "한화생명",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 22.8,
+      "RR_NOW_TP1": 3.0,
+      "BALANCE_SCORE": 58.2,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 10.7,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    },
+    {
+      "종목코드": "083650",
+      "종목명": "비에이치아이",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 27.2,
+      "RR_NOW_TP1": 1.43,
+      "BALANCE_SCORE": 12.4,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 11.4,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.408,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    },
+    {
+      "종목코드": "396470",
+      "종목명": "워트",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 26.2,
+      "RR_NOW_TP1": 2.48,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 19.9,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.407,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    },
+    {
+      "종목코드": "074600",
+      "종목명": "원익QnC",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 8.7,
+      "RR_NOW_TP1": 4.46,
+      "BALANCE_SCORE": 60.6,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 21.7,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    },
+    {
+      "종목코드": "011790",
+      "종목명": "SKC",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 7.0,
+      "RR_NOW_TP1": 2.23,
+      "BALANCE_SCORE": 72.1,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 14.1,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    },
+    {
+      "종목코드": "001450",
+      "종목명": "현대해상",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 28.1,
+      "RR_NOW_TP1": 1.08,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 8.8,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.41,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21350
+    }
+  ]
+}
