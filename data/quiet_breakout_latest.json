@@ -1,8 +1,8 @@
 {
  "ok": false,
- "reason": "밴드 비어있음 (표에 340종목 — 1200위까지 담긴 표가 필요하다)",
- "universe_size": 340,
- "trade_ymd": "20261214",
+ "reason": "밴드 비어있음 (표에 337종목 — 1200위까지 담긴 표가 필요하다)",
+ "universe_size": 337,
+ "trade_ymd": "20261215",
  "fetched": 0,
  "fetch_failed": 0,
  "still_missing": 0
