@@ -1,0 +1,113 @@
+{
+  "trade_ymd": "20261216",
+  "top_pick_count": 6,
+  "top_pick_by_type": {
+    "ALPHA": 6
+  },
+  "avg_elite": 15.8,
+  "avg_rr": 2.15,
+  "min_rr": 1.54,
+  "rr_lt_1_count": 0,
+  "avg_balance": 49.6,
+  "avg_win_rate": 0.406,
+  "est_win_rate_method": "ELITE_SCORE",
+  "est_win_rate_mode": "MATURE",
+  "est_win_rate_n": 21353,
+  "routes": {
+    "WAIT": 3,
+    "ATTACK": 2,
+    "CARRY": 1
+  },
+  "picks": [
+    {
+      "종목코드": "025980",
+      "종목명": "아난티",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 4.4,
+      "RR_NOW_TP1": 3.08,
+      "BALANCE_SCORE": 89.5,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 22.2,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    },
+    {
+      "종목코드": "047040",
+      "종목명": "대우건설",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 18.1,
+      "RR_NOW_TP1": 1.54,
+      "BALANCE_SCORE": 62.5,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 12.3,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    },
+    {
+      "종목코드": "396470",
+      "종목명": "워트",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 26.1,
+      "RR_NOW_TP1": 2.46,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 19.7,
+      "ROUTE": "CARRY",
+      "EST_WIN_RATE": 0.407,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    },
+    {
+      "종목코드": "375500",
+      "종목명": "DL이앤씨",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 11.6,
+      "RR_NOW_TP1": 1.76,
+      "BALANCE_SCORE": 54.2,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 9.4,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    },
+    {
+      "종목코드": "084370",
+      "종목명": "유진테크",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 8.4,
+      "RR_NOW_TP1": 2.52,
+      "BALANCE_SCORE": 62.2,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 20.2,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.405,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    },
+    {
+      "종목코드": "067310",
+      "종목명": "하나마이크론",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 26.3,
+      "RR_NOW_TP1": 1.56,
+      "BALANCE_SCORE": 29.4,
+      "ENTRY_GAP_PCT": 1.5,
+      "TP1_PCT": 14.9,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.407,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21353
+    }
+  ]
+}

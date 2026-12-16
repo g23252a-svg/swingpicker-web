@@ -9234,5 +9234,28 @@
     "alerted_events": [
       "032820_20261208_STOP_HIT_20261214"
     ]
+  },
+  {
+    "code": "004170",
+    "name": "신세계",
+    "entry_ymd": "20261204",
+    "entry_px": 256000.0,
+    "qty": 0,
+    "stop_px": 242500.0,
+    "stop_px_initial": 242500.0,
+    "take_px1": 305500.0,
+    "take_px2": 417500.0,
+    "trailing_high": 288500.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261216",
+    "last_close_px": 240000.0,
+    "unrealized_pnl_pct": -6.25,
+    "realized_pnl_pct": -6.25,
+    "close_ymd": "20261216",
+    "close_px": 240000.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "004170_20261204_STOP_HIT_20261216"
+    ]
   }
 ]

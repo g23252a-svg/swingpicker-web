@@ -776,3 +776,9 @@
 20261215,016360,삼성증권,True,False,True,False,BUY,100.0,32.4,32.4,22.5,WAIT,1.95,0.0,-4.05,-4.03,GREEN,recommend_20261215.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261215,081660,미스토홀딩스,True,False,True,False,BUY,90.0,29.2,29.2,20.8,WAIT,2.73,0.0,-12.31,-17.98,GREEN,recommend_20261215.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261215,097950,CJ제일제당,True,False,True,False,BUY,100.0,29.5,29.5,20.8,WAIT,1.26,0.0,2.18,0.71,GREEN,recommend_20261215.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261216,025980,아난티,True,True,False,True,BUY,90.0,5.4,5.4,4.4,WAIT,3.08,0.0,-17.53,-35.9,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261216,047040,대우건설,True,False,True,False,BUY,100.0,26.8,26.8,18.1,ATTACK,1.54,0.0,-18.86,-33.2,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261216,396470,워트,True,False,True,False,BUY,85.0,52.4,52.4,26.1,CARRY,2.46,0.0,-8.44,-7.68,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261216,375500,DL이앤씨,True,False,True,False,BUY,100.0,20.3,20.3,11.6,WAIT,1.76,0.0,-20.59,-36.01,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261216,084370,유진테크,True,False,True,False,BUY,90.0,15.1,15.1,8.4,WAIT,2.52,0.0,-28.8,-5.49,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261216,067310,하나마이크론,True,False,True,False,BUY,100.0,43.5,43.5,26.3,ATTACK,1.56,1.5,-33.11,-36.95,GREEN,recommend_20261216.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
