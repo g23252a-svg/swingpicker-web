@@ -1,0 +1,53 @@
+{
+ "ok": true,
+ "horizon_bdays": 5,
+ "lookback_days": 60,
+ "n_days_used": 56,
+ "axes": {
+  "STRUCT_SCORE": {
+   "n_days": 56,
+   "mean_ic": -0.0465,
+   "t_stat": -1.96,
+   "orientation": 1,
+   "pct_positive": 0.464,
+   "verdict": "무신호"
+  },
+  "TIMING_SCORE": {
+   "n_days": 56,
+   "mean_ic": -0.0158,
+   "t_stat": -0.67,
+   "orientation": 1,
+   "pct_positive": 0.464,
+   "verdict": "무신호"
+  },
+  "AI_SCORE": {
+   "n_days": 0,
+   "verdict": "표본부족"
+  },
+  "FINAL_SCORE": {
+   "n_days": 56,
+   "mean_ic": -0.0286,
+   "t_stat": -1.19,
+   "orientation": 1,
+   "pct_positive": 0.5,
+   "verdict": "무신호"
+  },
+  "ELITE_SCORE": {
+   "n_days": 56,
+   "mean_ic": -0.0194,
+   "t_stat": -1.19,
+   "orientation": 1,
+   "pct_positive": 0.536,
+   "verdict": "무신호"
+  },
+  "POC_GAP": {
+   "n_days": 56,
+   "mean_ic": -0.0533,
+   "t_stat": -2.44,
+   "orientation": -1,
+   "pct_positive": 0.357,
+   "verdict": "유효"
+  }
+ },
+ "warnings": []
+}

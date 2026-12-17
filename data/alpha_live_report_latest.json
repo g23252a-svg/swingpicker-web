@@ -1,197 +1,197 @@
 {
  "ok": true,
  "alpha_live_from": "20260714",
- "asof": "20261207",
- "n_days": 88,
+ "asof": "20261208",
+ "n_days": 89,
  "files_scanned": 120,
  "files_skipped": 0,
  "stop_pct": -0.08,
  "definition": "진입 t+1 시가 · -8% 장중 스톱 · t+h 종가",
  "horizons": {
   "h3": {
-   "n_days": 88,
-   "ic_mean": 0.03,
+   "n_days": 89,
+   "ic_mean": 0.0287,
    "ic_median": 0.0403,
    "ic_positive_days": 53,
    "ic_t": {
-    "n": 88,
-    "t": 1.524,
-    "p": 0.1312
+    "n": 89,
+    "t": 1.471,
+    "p": 0.1448
    },
    "universe": {
-    "n": 88,
-    "mean_pct": -0.075,
-    "median_pct": 0.045,
-    "win_rate": 0.5114,
-    "cum_pct": -6.63
+    "n": 89,
+    "mean_pct": -0.061,
+    "median_pct": 0.063,
+    "win_rate": 0.5169,
+    "cum_pct": -5.45
    },
    "top1": {
-    "n": 88,
-    "mean_pct": -1.075,
-    "median_pct": -0.913,
-    "win_rate": 0.4091,
-    "cum_pct": -94.58,
-    "excess_mean_pct": -1.0,
+    "n": 89,
+    "mean_pct": -1.064,
+    "median_pct": -0.906,
+    "win_rate": 0.4045,
+    "cum_pct": -94.69,
+    "excess_mean_pct": -1.003,
     "excess_t": {
-     "n": 88,
-     "t": -1.501,
-     "p": 0.1371
+     "n": 89,
+     "t": -1.523,
+     "p": 0.1314
     },
-    "stop_rate": 0.2727
+    "stop_rate": 0.2697
    },
    "gated_top1": {
-    "n": 88,
-    "mean_pct": -1.181,
-    "median_pct": -0.529,
-    "win_rate": 0.4205,
-    "cum_pct": -103.91,
-    "excess_mean_pct": -1.105,
+    "n": 89,
+    "mean_pct": -1.257,
+    "median_pct": -0.571,
+    "win_rate": 0.4157,
+    "cum_pct": -111.91,
+    "excess_mean_pct": -1.196,
     "excess_t": {
-     "n": 88,
-     "t": -2.117,
-     "p": 0.0371
+     "n": 89,
+     "t": -2.282,
+     "p": 0.0249
     },
-    "stop_rate": 0.3409,
-    "n_days": 88,
+    "stop_rate": 0.3483,
+    "n_days": 89,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 40,
+    "pick_days_covered": 41,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top3": {
-    "n": 88,
-    "mean_pct": -0.851,
-    "median_pct": -1.268,
-    "win_rate": 0.3977,
-    "cum_pct": -74.87,
-    "excess_mean_pct": -0.775,
+    "n": 89,
+    "mean_pct": -0.864,
+    "median_pct": -1.325,
+    "win_rate": 0.3933,
+    "cum_pct": -76.91,
+    "excess_mean_pct": -0.803,
     "excess_t": {
-     "n": 88,
-     "t": -1.671,
-     "p": 0.0983
+     "n": 89,
+     "t": -1.747,
+     "p": 0.0841
     },
-    "stop_rate": 0.2576
+    "stop_rate": 0.2547
    },
    "gated_top3": {
-    "n": 88,
-    "mean_pct": -0.588,
-    "median_pct": -0.616,
-    "win_rate": 0.4659,
-    "cum_pct": -51.78,
-    "excess_mean_pct": -0.513,
+    "n": 89,
+    "mean_pct": -0.653,
+    "median_pct": -0.641,
+    "win_rate": 0.4607,
+    "cum_pct": -58.15,
+    "excess_mean_pct": -0.592,
     "excess_t": {
-     "n": 88,
-     "t": -1.21,
-     "p": 0.2297
+     "n": 89,
+     "t": -1.388,
+     "p": 0.1688
     },
-    "stop_rate": 0.303,
-    "n_days": 88,
+    "stop_rate": 0.3071,
+    "n_days": 89,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 40,
+    "pick_days_covered": 41,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top5": {
-    "n": 88,
-    "mean_pct": -0.994,
-    "median_pct": -1.322,
-    "win_rate": 0.3409,
-    "cum_pct": -87.47,
-    "excess_mean_pct": -0.919,
+    "n": 89,
+    "mean_pct": -1.016,
+    "median_pct": -1.437,
+    "win_rate": 0.3371,
+    "cum_pct": -90.46,
+    "excess_mean_pct": -0.955,
     "excess_t": {
-     "n": 88,
-     "t": -2.438,
-     "p": 0.0168
+     "n": 89,
+     "t": -2.551,
+     "p": 0.0125
     },
-    "stop_rate": 0.2523
+    "stop_rate": 0.2494
    },
    "gated_top5": {
-    "n": 88,
-    "mean_pct": -0.632,
-    "median_pct": -0.634,
-    "win_rate": 0.4545,
-    "cum_pct": -55.59,
-    "excess_mean_pct": -0.556,
+    "n": 89,
+    "mean_pct": -0.703,
+    "median_pct": -0.635,
+    "win_rate": 0.4494,
+    "cum_pct": -62.61,
+    "excess_mean_pct": -0.642,
     "excess_t": {
-     "n": 88,
-     "t": -1.605,
-     "p": 0.1122
+     "n": 89,
+     "t": -1.817,
+     "p": 0.0726
     },
-    "stop_rate": 0.2886,
-    "n_days": 88,
+    "stop_rate": 0.2944,
+    "n_days": 89,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 40,
+    "pick_days_covered": 41,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top10": {
-    "n": 88,
-    "mean_pct": -0.707,
-    "median_pct": -0.337,
-    "win_rate": 0.4659,
-    "cum_pct": -62.25,
-    "excess_mean_pct": -0.632,
+    "n": 89,
+    "mean_pct": -0.681,
+    "median_pct": -0.312,
+    "win_rate": 0.4719,
+    "cum_pct": -60.61,
+    "excess_mean_pct": -0.62,
     "excess_t": {
-     "n": 88,
-     "t": -2.069,
-     "p": 0.0415
+     "n": 89,
+     "t": -2.051,
+     "p": 0.0433
     },
-    "stop_rate": 0.2489
+    "stop_rate": 0.2472
    },
    "gated_top10": {
-    "n": 88,
-    "mean_pct": -0.549,
-    "median_pct": -0.908,
-    "win_rate": 0.3864,
-    "cum_pct": -48.27,
-    "excess_mean_pct": -0.473,
+    "n": 89,
+    "mean_pct": -0.58,
+    "median_pct": -0.929,
+    "win_rate": 0.382,
+    "cum_pct": -51.61,
+    "excess_mean_pct": -0.519,
     "excess_t": {
-     "n": 88,
-     "t": -1.803,
-     "p": 0.0749
+     "n": 89,
+     "t": -1.968,
+     "p": 0.0522
     },
-    "stop_rate": 0.2593,
-    "n_days": 88,
+    "stop_rate": 0.2631,
+    "n_days": 89,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 40,
+    "pick_days_covered": 41,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "official": {
     "axis": "공식 매수(기록된 결정)",
     "is_reconstruction": false,
-    "days_recorded": 88,
+    "days_recorded": 89,
     "days_unrecorded": 0,
-    "pick_days": 40,
+    "pick_days": 41,
     "no_pick_days": 48,
-    "pick_days_declared": 40,
+    "pick_days_declared": 41,
     "days_pick_unmeasured": 0,
-    "pick_day_rate": 0.4545,
-    "measured_pick_day_rate": 0.4545,
+    "pick_day_rate": 0.4607,
+    "measured_pick_day_rate": 0.4607,
     "on_pick_days": {
-     "n": 40,
-     "mean_pct": -2.212,
-     "median_pct": -2.691,
-     "win_rate": 0.375,
-     "cum_pct": -88.48,
-     "excess_mean_pct": -1.684,
+     "n": 41,
+     "mean_pct": -2.234,
+     "median_pct": -3.065,
+     "win_rate": 0.3659,
+     "cum_pct": -91.58,
+     "excess_mean_pct": -1.747,
      "excess_t": {
-      "n": 40,
-      "t": -2.046,
-      "p": 0.0475
+      "n": 41,
+      "t": -2.17,
+      "p": 0.036
      },
-     "stop_rate": 0.4
+     "stop_rate": 0.3902
     },
     "all_days_cash": {
-     "n": 88,
-     "mean_pct": -1.005,
+     "n": 89,
+     "mean_pct": -1.029,
      "median_pct": 0.0,
-     "win_rate": 0.1705,
-     "cum_pct": -88.48,
+     "win_rate": 0.1685,
+     "cum_pct": -91.58,
      "note": "픽 없는 날은 0%(현금)로 계산"
     }
    },
@@ -214,208 +214,208 @@
     }
    },
    "by_normal": {
-    "n_days": 40,
-    "ic_mean": 0.0142,
+    "n_days": 41,
+    "ic_mean": 0.0117,
     "top1": {
-     "n": 40,
-     "mean_pct": -1.595,
-     "median_pct": -3.195,
-     "win_rate": 0.375,
-     "cum_pct": -63.82
+     "n": 41,
+     "mean_pct": -1.559,
+     "median_pct": -2.748,
+     "win_rate": 0.3659,
+     "cum_pct": -63.92
     },
     "universe": {
-     "n": 40,
-     "mean_pct": -0.628,
-     "median_pct": -0.398,
-     "win_rate": 0.475,
-     "cum_pct": -25.11
+     "n": 41,
+     "mean_pct": -0.584,
+     "median_pct": -0.222,
+     "win_rate": 0.4878,
+     "cum_pct": -23.93
     }
    }
   },
   "h5": {
-   "n_days": 86,
-   "ic_mean": 0.0459,
-   "ic_median": 0.043,
+   "n_days": 87,
+   "ic_mean": 0.0447,
+   "ic_median": 0.0424,
    "ic_positive_days": 57,
    "ic_t": {
-    "n": 86,
-    "t": 2.711,
-    "p": 0.0081
+    "n": 87,
+    "t": 2.668,
+    "p": 0.0091
    },
    "universe": {
-    "n": 86,
-    "mean_pct": -0.339,
-    "median_pct": -1.296,
-    "win_rate": 0.3953,
-    "cum_pct": -29.16
+    "n": 87,
+    "mean_pct": -0.33,
+    "median_pct": -1.242,
+    "win_rate": 0.4023,
+    "cum_pct": -28.67
    },
    "top1": {
-    "n": 86,
-    "mean_pct": -1.136,
-    "median_pct": -1.597,
-    "win_rate": 0.3721,
-    "cum_pct": -97.73,
-    "excess_mean_pct": -0.797,
+    "n": 87,
+    "mean_pct": -1.06,
+    "median_pct": -1.406,
+    "win_rate": 0.3793,
+    "cum_pct": -92.24,
+    "excess_mean_pct": -0.731,
     "excess_t": {
-     "n": 86,
-     "t": -1.143,
-     "p": 0.2564
+     "n": 87,
+     "t": -1.054,
+     "p": 0.2947
     },
-    "stop_rate": 0.3256
+    "stop_rate": 0.3218
    },
    "gated_top1": {
-    "n": 86,
-    "mean_pct": -1.319,
-    "median_pct": -3.866,
-    "win_rate": 0.3372,
-    "cum_pct": -113.47,
-    "excess_mean_pct": -0.98,
+    "n": 87,
+    "mean_pct": -1.396,
+    "median_pct": -4.273,
+    "win_rate": 0.3333,
+    "cum_pct": -121.47,
+    "excess_mean_pct": -1.067,
     "excess_t": {
-     "n": 86,
-     "t": -1.553,
-     "p": 0.1241
+     "n": 87,
+     "t": -1.693,
+     "p": 0.094
     },
-    "stop_rate": 0.4186,
-    "n_days": 86,
+    "stop_rate": 0.4253,
+    "n_days": 87,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 38,
+    "pick_days_covered": 39,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top3": {
-    "n": 86,
-    "mean_pct": -0.914,
-    "median_pct": -1.651,
-    "win_rate": 0.407,
-    "cum_pct": -78.61,
-    "excess_mean_pct": -0.575,
+    "n": 87,
+    "mean_pct": -0.89,
+    "median_pct": -1.574,
+    "win_rate": 0.4138,
+    "cum_pct": -77.43,
+    "excess_mean_pct": -0.56,
     "excess_t": {
-     "n": 86,
-     "t": -1.136,
-     "p": 0.259
+     "n": 87,
+     "t": -1.12,
+     "p": 0.2659
     },
-    "stop_rate": 0.3411
+    "stop_rate": 0.3372
    },
    "gated_top3": {
-    "n": 86,
-    "mean_pct": -1.12,
-    "median_pct": -3.069,
-    "win_rate": 0.3256,
-    "cum_pct": -96.35,
-    "excess_mean_pct": -0.781,
+    "n": 87,
+    "mean_pct": -1.173,
+    "median_pct": -3.121,
+    "win_rate": 0.3218,
+    "cum_pct": -102.05,
+    "excess_mean_pct": -0.843,
     "excess_t": {
-     "n": 86,
-     "t": -1.783,
-     "p": 0.0781
+     "n": 87,
+     "t": -1.928,
+     "p": 0.0572
     },
-    "stop_rate": 0.4109,
-    "n_days": 86,
+    "stop_rate": 0.4138,
+    "n_days": 87,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 38,
+    "pick_days_covered": 39,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top5": {
-    "n": 86,
-    "mean_pct": -1.261,
-    "median_pct": -1.724,
-    "win_rate": 0.3721,
-    "cum_pct": -108.49,
-    "excess_mean_pct": -0.922,
+    "n": 87,
+    "mean_pct": -1.24,
+    "median_pct": -1.676,
+    "win_rate": 0.3793,
+    "cum_pct": -107.87,
+    "excess_mean_pct": -0.91,
     "excess_t": {
-     "n": 86,
-     "t": -2.304,
-     "p": 0.0237
+     "n": 87,
+     "t": -2.299,
+     "p": 0.0239
     },
-    "stop_rate": 0.3558
+    "stop_rate": 0.3517
    },
    "gated_top5": {
-    "n": 86,
-    "mean_pct": -0.854,
-    "median_pct": -2.064,
-    "win_rate": 0.3372,
-    "cum_pct": -73.43,
-    "excess_mean_pct": -0.515,
+    "n": 87,
+    "mean_pct": -0.905,
+    "median_pct": -2.158,
+    "win_rate": 0.3333,
+    "cum_pct": -78.72,
+    "excess_mean_pct": -0.575,
     "excess_t": {
-     "n": 86,
-     "t": -1.35,
-     "p": 0.1807
+     "n": 87,
+     "t": -1.507,
+     "p": 0.1356
     },
-    "stop_rate": 0.3953,
-    "n_days": 86,
+    "stop_rate": 0.3977,
+    "n_days": 87,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 38,
+    "pick_days_covered": 39,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "top10": {
-    "n": 86,
-    "mean_pct": -1.069,
-    "median_pct": -1.198,
-    "win_rate": 0.3721,
-    "cum_pct": -91.97,
-    "excess_mean_pct": -0.73,
+    "n": 87,
+    "mean_pct": -1.056,
+    "median_pct": -1.187,
+    "win_rate": 0.3793,
+    "cum_pct": -91.83,
+    "excess_mean_pct": -0.726,
     "excess_t": {
-     "n": 86,
-     "t": -2.381,
-     "p": 0.0195
+     "n": 87,
+     "t": -2.395,
+     "p": 0.0188
     },
-    "stop_rate": 0.3465
+    "stop_rate": 0.3437
    },
    "gated_top10": {
-    "n": 86,
-    "mean_pct": -0.9,
-    "median_pct": -1.8,
-    "win_rate": 0.3605,
-    "cum_pct": -77.41,
-    "excess_mean_pct": -0.561,
+    "n": 87,
+    "mean_pct": -0.929,
+    "median_pct": -1.819,
+    "win_rate": 0.3563,
+    "cum_pct": -80.8,
+    "excess_mean_pct": -0.599,
     "excess_t": {
-     "n": 86,
-     "t": -2.016,
-     "p": 0.0469
+     "n": 87,
+     "t": -2.158,
+     "p": 0.0337
     },
-    "stop_rate": 0.3811,
-    "n_days": 86,
+    "stop_rate": 0.3824,
+    "n_days": 87,
     "axis": "후보 풀 상단(재구성)",
     "is_reconstruction": true,
-    "pick_days_covered": 38,
+    "pick_days_covered": 39,
     "no_pick_days_counted": 48,
     "caveat": "공식 매수 발생 여부를 재현하지 않는다 — 픽이 없던 48일도 후보 1위를 산 것으로 계산했다. 공식 성적은 official 블록을 볼 것."
    },
    "official": {
     "axis": "공식 매수(기록된 결정)",
     "is_reconstruction": false,
-    "days_recorded": 86,
+    "days_recorded": 87,
     "days_unrecorded": 0,
-    "pick_days": 38,
+    "pick_days": 39,
     "no_pick_days": 48,
-    "pick_days_declared": 38,
+    "pick_days_declared": 39,
     "days_pick_unmeasured": 0,
-    "pick_day_rate": 0.4419,
-    "measured_pick_day_rate": 0.4419,
+    "pick_day_rate": 0.4483,
+    "measured_pick_day_rate": 0.4483,
     "on_pick_days": {
-     "n": 38,
-     "mean_pct": -3.488,
+     "n": 39,
+     "mean_pct": -3.603,
      "median_pct": -8.0,
-     "win_rate": 0.2368,
-     "cum_pct": -132.53,
-     "excess_mean_pct": -2.583,
+     "win_rate": 0.2308,
+     "cum_pct": -140.53,
+     "excess_mean_pct": -2.734,
      "excess_t": {
-      "n": 38,
-      "t": -2.798,
-      "p": 0.0081
+      "n": 39,
+      "t": -2.999,
+      "p": 0.0048
      },
-     "stop_rate": 0.5526
+     "stop_rate": 0.5641
     },
     "all_days_cash": {
-     "n": 86,
-     "mean_pct": -1.541,
+     "n": 87,
+     "mean_pct": -1.615,
      "median_pct": 0.0,
-     "win_rate": 0.1047,
-     "cum_pct": -132.53,
+     "win_rate": 0.1034,
+     "cum_pct": -140.53,
      "note": "픽 없는 날은 0%(현금)로 계산"
     }
    },
@@ -438,28 +438,28 @@
     }
    },
    "by_normal": {
-    "n_days": 38,
-    "ic_mean": 0.0058,
+    "n_days": 39,
+    "ic_mean": 0.0042,
     "top1": {
-     "n": 38,
-     "mean_pct": -2.316,
-     "median_pct": -3.531,
-     "win_rate": 0.2632,
-     "cum_pct": -88.0
+     "n": 39,
+     "mean_pct": -2.116,
+     "median_pct": -3.459,
+     "win_rate": 0.2821,
+     "cum_pct": -82.51
     },
     "universe": {
-     "n": 38,
-     "mean_pct": -0.988,
-     "median_pct": -0.463,
-     "win_rate": 0.4211,
-     "cum_pct": -37.55
+     "n": 39,
+     "mean_pct": -0.95,
+     "median_pct": -0.415,
+     "win_rate": 0.4359,
+     "cum_pct": -37.06
     }
    }
   }
  },
  "sessions": {
-  "snapshots": 185,
-  "real": 173,
+  "snapshots": 186,
+  "real": 174,
   "phantom_dropped": 12,
   "phantom_days": [
    "20260416",
@@ -478,88 +478,6 @@
   "rule": "직전 세션과 종가 99% 이상 동일 (공통 50종목 이상)이면 휴장 복사본"
  },
  "per_day": [
-  {
-   "ymd": "20261006",
-   "pool": 399,
-   "risk_off": false,
-   "official_recorded": true,
-   "official_n": 1,
-   "official_names": [
-    "파이버프로"
-   ],
-   "h3": {
-    "n_scored": 399,
-    "ic": -0.1047,
-    "universe_pct": -5.735,
-    "top1_pct": -8.0,
-    "top1_excess_pct": -2.265,
-    "top1_stop_rate": 1.0,
-    "top3_pct": -8.0,
-    "top3_excess_pct": -2.265,
-    "top3_stop_rate": 1.0,
-    "top5_pct": -7.246,
-    "top5_excess_pct": -1.511,
-    "top5_stop_rate": 0.8,
-    "top10_pct": -7.623,
-    "top10_excess_pct": -1.888,
-    "top10_stop_rate": 0.9,
-    "top1_name": "오름테라퓨틱",
-    "official_n_scored": 1,
-    "official_pct": -8.0,
-    "official_excess_pct": -2.265,
-    "official_stop_rate": 1.0,
-    "gated_pool": 3,
-    "gated_top1_pct": -8.0,
-    "gated_top1_excess_pct": -2.265,
-    "gated_top1_stop_rate": 1.0,
-    "gated_top3_pct": -8.0,
-    "gated_top3_excess_pct": -2.265,
-    "gated_top3_stop_rate": 1.0,
-    "gated_top5_pct": -8.0,
-    "gated_top5_excess_pct": -2.265,
-    "gated_top5_stop_rate": 1.0,
-    "gated_top10_pct": -8.0,
-    "gated_top10_excess_pct": -2.265,
-    "gated_top10_stop_rate": 1.0,
-    "gated_top1_name": "메지온"
-   },
-   "h5": {
-    "n_scored": 399,
-    "ic": -0.1343,
-    "universe_pct": -6.744,
-    "top1_pct": -8.0,
-    "top1_excess_pct": -1.256,
-    "top1_stop_rate": 1.0,
-    "top3_pct": -8.0,
-    "top3_excess_pct": -1.256,
-    "top3_stop_rate": 1.0,
-    "top5_pct": -7.345,
-    "top5_excess_pct": -0.601,
-    "top5_stop_rate": 0.8,
-    "top10_pct": -7.673,
-    "top10_excess_pct": -0.928,
-    "top10_stop_rate": 0.9,
-    "top1_name": "오름테라퓨틱",
-    "official_n_scored": 1,
-    "official_pct": -8.0,
-    "official_excess_pct": -1.256,
-    "official_stop_rate": 1.0,
-    "gated_pool": 3,
-    "gated_top1_pct": -8.0,
-    "gated_top1_excess_pct": -1.256,
-    "gated_top1_stop_rate": 1.0,
-    "gated_top3_pct": -8.0,
-    "gated_top3_excess_pct": -1.256,
-    "gated_top3_stop_rate": 1.0,
-    "gated_top5_pct": -8.0,
-    "gated_top5_excess_pct": -1.256,
-    "gated_top5_stop_rate": 1.0,
-    "gated_top10_pct": -8.0,
-    "gated_top10_excess_pct": -1.256,
-    "gated_top10_stop_rate": 1.0,
-    "gated_top1_name": "메지온"
-   }
-  },
   {
    "ymd": "20261007",
    "pool": 398,
@@ -3359,6 +3277,42 @@
     "gated_top10_excess_pct": -1.186,
     "gated_top10_stop_rate": 0.3,
     "gated_top1_name": "ISC"
+   },
+   "h5": {
+    "n_scored": 399,
+    "ic": -0.0535,
+    "universe_pct": 0.485,
+    "top1_pct": 5.496,
+    "top1_excess_pct": 5.011,
+    "top1_stop_rate": 0.0,
+    "top3_pct": 1.183,
+    "top3_excess_pct": 0.698,
+    "top3_stop_rate": 0.0,
+    "top5_pct": 0.617,
+    "top5_excess_pct": 0.131,
+    "top5_stop_rate": 0.0,
+    "top10_pct": 0.133,
+    "top10_excess_pct": -0.353,
+    "top10_stop_rate": 0.1,
+    "top1_name": "이마트",
+    "official_n_scored": 1,
+    "official_pct": -8.0,
+    "official_excess_pct": -8.485,
+    "official_stop_rate": 1.0,
+    "gated_pool": 18,
+    "gated_top1_pct": -8.0,
+    "gated_top1_excess_pct": -8.485,
+    "gated_top1_stop_rate": 1.0,
+    "gated_top3_pct": -5.706,
+    "gated_top3_excess_pct": -6.191,
+    "gated_top3_stop_rate": 0.6667,
+    "gated_top5_pct": -5.29,
+    "gated_top5_excess_pct": -5.775,
+    "gated_top5_stop_rate": 0.6,
+    "gated_top10_pct": -3.391,
+    "gated_top10_excess_pct": -3.877,
+    "gated_top10_stop_rate": 0.5,
+    "gated_top1_name": "ISC"
    }
   },
   {
@@ -3405,6 +3359,52 @@
     "gated_top10_excess_pct": 0.259,
     "gated_top10_stop_rate": 0.1,
     "gated_top1_name": "엘앤씨바이오"
+   }
+  },
+  {
+   "ymd": "20261208",
+   "pool": 348,
+   "risk_off": false,
+   "official_recorded": true,
+   "official_n": 1,
+   "official_names": [
+    "두산밥캣"
+   ],
+   "h3": {
+    "n_scored": 348,
+    "ic": -0.0853,
+    "universe_pct": 1.177,
+    "top1_pct": -0.104,
+    "top1_excess_pct": -1.281,
+    "top1_stop_rate": 0.0,
+    "top3_pct": -2.044,
+    "top3_excess_pct": -3.221,
+    "top3_stop_rate": 0.0,
+    "top5_pct": -2.991,
+    "top5_excess_pct": -4.168,
+    "top5_stop_rate": 0.0,
+    "top10_pct": 1.636,
+    "top10_excess_pct": 0.459,
+    "top10_stop_rate": 0.1,
+    "top1_name": "맥쿼리인프라",
+    "official_n_scored": 1,
+    "official_pct": -3.106,
+    "official_excess_pct": -4.283,
+    "official_stop_rate": 0.0,
+    "gated_pool": 20,
+    "gated_top1_pct": -8.0,
+    "gated_top1_excess_pct": -9.177,
+    "gated_top1_stop_rate": 1.0,
+    "gated_top3_pct": -6.369,
+    "gated_top3_excess_pct": -7.546,
+    "gated_top3_stop_rate": 0.6667,
+    "gated_top5_pct": -7.021,
+    "gated_top5_excess_pct": -8.198,
+    "gated_top5_stop_rate": 0.8,
+    "gated_top10_pct": -3.344,
+    "gated_top10_excess_pct": -4.521,
+    "gated_top10_stop_rate": 0.6,
+    "gated_top1_name": "두산"
    }
   }
  ],

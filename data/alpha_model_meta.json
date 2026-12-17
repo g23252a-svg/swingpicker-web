@@ -1,5 +1,5 @@
 {
- "trained_ymd": "20261216",
+ "trained_ymd": "20261217",
  "n_features": 106,
  "features": [
   "거래대금(억원)",
@@ -111,12 +111,12 @@
  ],
  "ok": true,
  "validated": true,
- "oos_days": 143,
- "oos_rows": 46388,
- "mean_ic": 0.0802,
- "ic_t": 4.3,
- "auc": 0.5252,
- "q5q1_spread_pct": 1.465,
+ "oos_days": 144,
+ "oos_rows": 46647,
+ "mean_ic": 0.081,
+ "ic_t": 4.37,
+ "auc": 0.5268,
+ "q5q1_spread_pct": 1.462,
  "gate": {
   "min_ic_t": 2.0,
   "min_auc": 0.52,
@@ -125,63 +125,63 @@
  "calibration": [
   {
    "decile": 0,
-   "n": 4563,
-   "win_rate": 0.3522,
-   "avg_fwd_pct": -3.655
+   "n": 4588,
+   "win_rate": 0.3511,
+   "avg_fwd_pct": -3.559
   },
   {
    "decile": 1,
-   "n": 4630,
-   "win_rate": 0.3693,
-   "avg_fwd_pct": -2.49
-  },
-  {
-   "decile": 2,
-   "n": 4647,
-   "win_rate": 0.3747,
-   "avg_fwd_pct": -2.394
-  },
-  {
-   "decile": 3,
-   "n": 4629,
-   "win_rate": 0.3634,
+   "n": 4659,
+   "win_rate": 0.3741,
    "avg_fwd_pct": -2.58
   },
   {
+   "decile": 2,
+   "n": 4673,
+   "win_rate": 0.3726,
+   "avg_fwd_pct": -2.407
+  },
+  {
+   "decile": 3,
+   "n": 4652,
+   "win_rate": 0.3618,
+   "avg_fwd_pct": -2.645
+  },
+  {
    "decile": 4,
-   "n": 4621,
-   "win_rate": 0.3698,
-   "avg_fwd_pct": -2.487
+   "n": 4646,
+   "win_rate": 0.3773,
+   "avg_fwd_pct": -2.203
   },
   {
    "decile": 5,
-   "n": 4660,
-   "win_rate": 0.376,
-   "avg_fwd_pct": -2.124
+   "n": 4692,
+   "win_rate": 0.3706,
+   "avg_fwd_pct": -2.208
   },
   {
    "decile": 6,
-   "n": 4641,
-   "win_rate": 0.3986,
-   "avg_fwd_pct": -1.842
+   "n": 4661,
+   "win_rate": 0.3888,
+   "avg_fwd_pct": -1.839
   },
   {
    "decile": 7,
-   "n": 4635,
-   "win_rate": 0.3892,
-   "avg_fwd_pct": -1.645
+   "n": 4664,
+   "win_rate": 0.3952,
+   "avg_fwd_pct": -1.595
   },
   {
    "decile": 8,
-   "n": 4642,
-   "win_rate": 0.397,
-   "avg_fwd_pct": -1.518
+   "n": 4668,
+   "win_rate": 0.4012,
+   "avg_fwd_pct": -1.616
   },
   {
    "decile": 9,
-   "n": 4720,
-   "win_rate": 0.41,
-   "avg_fwd_pct": -1.179
+   "n": 4744,
+   "win_rate": 0.4066,
+   "avg_fwd_pct": -1.101
   }
  ],
  "validation_scheme": "purged_label_end_v1",
@@ -194,7 +194,7 @@
    "train_last_anchor": "20260422",
    "train_last_label_end": "20260430",
    "train_days": 34,
-   "purged_rows": 2572
+   "purged_rows": 2568
   },
   {
    "test_month": "202606",
@@ -202,7 +202,7 @@
    "train_last_anchor": "20260520",
    "train_last_label_end": "20260529",
    "train_days": 52,
-   "purged_rows": 2833
+   "purged_rows": 2827
   },
   {
    "test_month": "202607",
@@ -218,7 +218,7 @@
    "train_last_anchor": "20260723",
    "train_last_label_end": "20260731",
    "train_days": 95,
-   "purged_rows": 1607
+   "purged_rows": 1604
   },
   {
    "test_month": "202609",
@@ -234,7 +234,7 @@
    "train_last_anchor": "20260918",
    "train_last_label_end": "20260930",
    "train_days": 133,
-   "purged_rows": 1907
+   "purged_rows": 1903
   },
   {
    "test_month": "202611",
@@ -250,7 +250,7 @@
    "train_last_anchor": "20261120",
    "train_last_label_end": "20261130",
    "train_days": 173,
-   "purged_rows": 1644
+   "purged_rows": 1646
   }
  ],
  "model_saved": true

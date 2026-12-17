@@ -1,7 +1,24 @@
 {
-  "trade_date": "20261216",
-  "generated_at": "2026-12-17 03:04:59",
-  "decision": "CASH",
-  "count": 0,
-  "stocks": []
+  "trade_date": "20261217",
+  "generated_at": "2026-12-17 23:10:53",
+  "count": 1,
+  "stocks": [
+    {
+      "rank": 1,
+      "code": "066970",
+      "name": "엘앤에프",
+      "route": "ATTACK",
+      "score": 47.2,
+      "close": 73900,
+      "entry": 73900,
+      "stop": 67900,
+      "target1": 82400,
+      "target2": 85100,
+      "est_win_rate": 0.399,
+      "rr": 1.4,
+      "sector": "2차전지",
+      "market": "KOSPI",
+      "url": "https://ldyprotrader.com/stock/066970"
+    }
+  ]
 }

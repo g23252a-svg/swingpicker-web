@@ -1,0 +1,52 @@
+{
+  "trade_ymd": "20261217",
+  "top_pick_count": 2,
+  "top_pick_by_type": {
+    "ALPHA": 2
+  },
+  "avg_elite": 30.4,
+  "avg_rr": 1.63,
+  "min_rr": 1.42,
+  "rr_lt_1_count": 0,
+  "avg_balance": 0.0,
+  "avg_win_rate": 0.409,
+  "est_win_rate_method": "ELITE_SCORE",
+  "est_win_rate_mode": "MATURE",
+  "est_win_rate_n": 21483,
+  "routes": {
+    "ATTACK": 1,
+    "CARRY": 1
+  },
+  "picks": [
+    {
+      "종목코드": "066970",
+      "종목명": "엘앤에프",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 24.2,
+      "RR_NOW_TP1": 1.42,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 11.5,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.399,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21483
+    },
+    {
+      "종목코드": "190510",
+      "종목명": "나무가",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 36.6,
+      "RR_NOW_TP1": 1.84,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 14.7,
+      "ROUTE": "CARRY",
+      "EST_WIN_RATE": 0.419,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21483
+    }
+  ]
+}
