@@ -1,24 +1,24 @@
 {
-  "trade_date": "20261217",
-  "generated_at": "2026-12-17 23:10:53",
+  "trade_date": "20261218",
+  "generated_at": "2026-12-18 22:42:29",
   "count": 1,
   "stocks": [
     {
       "rank": 1,
-      "code": "066970",
-      "name": "엘앤에프",
+      "code": "017900",
+      "name": "광전자",
       "route": "ATTACK",
-      "score": 47.2,
-      "close": 73900,
-      "entry": 73900,
-      "stop": 67900,
-      "target1": 82400,
-      "target2": 85100,
-      "est_win_rate": 0.399,
-      "rr": 1.4,
-      "sector": "2차전지",
+      "score": 67.7,
+      "close": 7080,
+      "entry": 7080,
+      "stop": 6510,
+      "target1": 8590,
+      "target2": 9430,
+      "est_win_rate": 0.434,
+      "rr": 2.6,
+      "sector": "반도체",
       "market": "KOSPI",
-      "url": "https://ldyprotrader.com/stock/066970"
+      "url": "https://ldyprotrader.com/stock/017900"
     }
   ]
 }

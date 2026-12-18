@@ -9257,5 +9257,30 @@
     "alerted_events": [
       "004170_20261204_STOP_HIT_20261216"
     ]
+  },
+  {
+    "code": "001040",
+    "name": "CJ",
+    "entry_ymd": "20261130",
+    "entry_px": 132200.0,
+    "qty": 0,
+    "stop_px": 121600.0,
+    "stop_px_initial": 121600.0,
+    "take_px1": 145000.0,
+    "take_px2": 154600.0,
+    "trailing_high": 146500.0,
+    "status": "CLOSED_STOP",
+    "last_check_ymd": "20261218",
+    "last_close_px": 119800.0,
+    "unrealized_pnl_pct": -9.38,
+    "realized_pnl_pct": -9.38,
+    "close_ymd": "20261218",
+    "close_px": 119800.0,
+    "close_reason": "STOP_HIT",
+    "alerted_events": [
+      "001040_20261130_WARN_DRAWDOWN_20261216",
+      "001040_20261130_WARN_DRAWDOWN_20261217",
+      "001040_20261130_STOP_HIT_20261218"
+    ]
   }
 ]

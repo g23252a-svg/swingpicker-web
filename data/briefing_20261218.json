@@ -1,0 +1,24 @@
+{
+  "trade_date": "20261218",
+  "generated_at": "2026-12-18 22:42:29",
+  "count": 1,
+  "stocks": [
+    {
+      "rank": 1,
+      "code": "017900",
+      "name": "광전자",
+      "route": "ATTACK",
+      "score": 67.7,
+      "close": 7080,
+      "entry": 7080,
+      "stop": 6510,
+      "target1": 8590,
+      "target2": 9430,
+      "est_win_rate": 0.434,
+      "rr": 2.6,
+      "sector": "반도체",
+      "market": "KOSPI",
+      "url": "https://ldyprotrader.com/stock/017900"
+    }
+  ]
+}
