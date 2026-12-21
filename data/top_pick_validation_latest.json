@@ -1,97 +1,52 @@
 {
-  "trade_ymd": "20261218",
-  "top_pick_count": 5,
+  "trade_ymd": "20261221",
+  "top_pick_count": 2,
   "top_pick_by_type": {
-    "ALPHA": 5
+    "ALPHA": 2
   },
-  "avg_elite": 23.4,
-  "avg_rr": 1.85,
-  "min_rr": 1.5,
+  "avg_elite": 22.2,
+  "avg_rr": 2.52,
+  "min_rr": 1.87,
   "rr_lt_1_count": 0,
-  "avg_balance": 29.4,
-  "avg_win_rate": 0.422,
+  "avg_balance": 29.2,
+  "avg_win_rate": 0.477,
   "est_win_rate_method": "ELITE_SCORE",
   "est_win_rate_mode": "MATURE",
-  "est_win_rate_n": 21598,
+  "est_win_rate_n": 21726,
   "routes": {
-    "ATTACK": 3,
-    "WAIT": 2
+    "ATTACK": 1,
+    "ARMED": 1
   },
   "picks": [
     {
-      "종목코드": "017900",
-      "종목명": "광전자",
+      "종목코드": "010170",
+      "종목명": "대한광통신",
       "TOP_PICK_TYPE": "ALPHA",
-      "ELITE_SCORE": 37.3,
-      "RR_NOW_TP1": 2.65,
+      "ELITE_SCORE": 33.0,
+      "RR_NOW_TP1": 3.17,
       "BALANCE_SCORE": 0.0,
       "ENTRY_GAP_PCT": 0.0,
-      "TP1_PCT": 21.3,
+      "TP1_PCT": 17.2,
       "ROUTE": "ATTACK",
-      "EST_WIN_RATE": 0.434,
+      "EST_WIN_RATE": 0.478,
       "EST_WIN_RATE_METHOD": "ELITE_SCORE",
       "EST_WIN_RATE_MODE": "MATURE",
-      "EST_WIN_RATE_N": 21598
-    },
-    {
-      "종목코드": "006360",
-      "종목명": "GS건설",
-      "TOP_PICK_TYPE": "ALPHA",
-      "ELITE_SCORE": 34.5,
-      "RR_NOW_TP1": 1.5,
-      "BALANCE_SCORE": 0.0,
-      "ENTRY_GAP_PCT": 0.0,
-      "TP1_PCT": 12.0,
-      "ROUTE": "ATTACK",
-      "EST_WIN_RATE": 0.429,
-      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
-      "EST_WIN_RATE_MODE": "MATURE",
-      "EST_WIN_RATE_N": 21598
-    },
-    {
-      "종목코드": "084370",
-      "종목명": "유진테크",
-      "TOP_PICK_TYPE": "ALPHA",
-      "ELITE_SCORE": 26.7,
-      "RR_NOW_TP1": 1.94,
-      "BALANCE_SCORE": 26.0,
-      "ENTRY_GAP_PCT": 0.0,
-      "TP1_PCT": 15.7,
-      "ROUTE": "ATTACK",
-      "EST_WIN_RATE": 0.417,
-      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
-      "EST_WIN_RATE_MODE": "MATURE",
-      "EST_WIN_RATE_N": 21598
-    },
-    {
-      "종목코드": "066970",
-      "종목명": "엘앤에프",
-      "TOP_PICK_TYPE": "ALPHA",
-      "ELITE_SCORE": 8.1,
-      "RR_NOW_TP1": 1.59,
-      "BALANCE_SCORE": 63.4,
-      "ENTRY_GAP_PCT": 0.0,
-      "TP1_PCT": 12.9,
-      "ROUTE": "WAIT",
-      "EST_WIN_RATE": 0.415,
-      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
-      "EST_WIN_RATE_MODE": "MATURE",
-      "EST_WIN_RATE_N": 21598
+      "EST_WIN_RATE_N": 21726
     },
     {
       "종목코드": "257720",
       "종목명": "실리콘투",
       "TOP_PICK_TYPE": "ALPHA",
-      "ELITE_SCORE": 10.2,
-      "RR_NOW_TP1": 1.56,
-      "BALANCE_SCORE": 57.8,
+      "ELITE_SCORE": 11.4,
+      "RR_NOW_TP1": 1.87,
+      "BALANCE_SCORE": 58.5,
       "ENTRY_GAP_PCT": 0.0,
-      "TP1_PCT": 12.7,
-      "ROUTE": "WAIT",
-      "EST_WIN_RATE": 0.415,
+      "TP1_PCT": 14.4,
+      "ROUTE": "ARMED",
+      "EST_WIN_RATE": 0.477,
       "EST_WIN_RATE_METHOD": "ELITE_SCORE",
       "EST_WIN_RATE_MODE": "MATURE",
-      "EST_WIN_RATE_N": 21598
+      "EST_WIN_RATE_N": 21726
     }
   ]
 }

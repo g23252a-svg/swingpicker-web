@@ -1,0 +1,52 @@
+{
+  "trade_ymd": "20261221",
+  "top_pick_count": 2,
+  "top_pick_by_type": {
+    "ALPHA": 2
+  },
+  "avg_elite": 22.2,
+  "avg_rr": 2.52,
+  "min_rr": 1.87,
+  "rr_lt_1_count": 0,
+  "avg_balance": 29.2,
+  "avg_win_rate": 0.477,
+  "est_win_rate_method": "ELITE_SCORE",
+  "est_win_rate_mode": "MATURE",
+  "est_win_rate_n": 21726,
+  "routes": {
+    "ATTACK": 1,
+    "ARMED": 1
+  },
+  "picks": [
+    {
+      "종목코드": "010170",
+      "종목명": "대한광통신",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 33.0,
+      "RR_NOW_TP1": 3.17,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 17.2,
+      "ROUTE": "ATTACK",
+      "EST_WIN_RATE": 0.478,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21726
+    },
+    {
+      "종목코드": "257720",
+      "종목명": "실리콘투",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 11.4,
+      "RR_NOW_TP1": 1.87,
+      "BALANCE_SCORE": 58.5,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 14.4,
+      "ROUTE": "ARMED",
+      "EST_WIN_RATE": 0.477,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21726
+    }
+  ]
+}

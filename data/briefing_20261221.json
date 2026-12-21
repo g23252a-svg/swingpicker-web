@@ -1,0 +1,24 @@
+{
+  "trade_date": "20261221",
+  "generated_at": "2026-12-22 01:39:14",
+  "count": 1,
+  "stocks": [
+    {
+      "rank": 1,
+      "code": "010170",
+      "name": "대한광통신",
+      "route": "ATTACK",
+      "score": 61.0,
+      "close": 14930,
+      "entry": 14930,
+      "stop": 14120,
+      "target1": 17500,
+      "target2": 19870,
+      "est_win_rate": 0.478,
+      "rr": 3.2,
+      "sector": "기타",
+      "market": "KOSDAQ",
+      "url": "https://ldyprotrader.com/stock/010170"
+    }
+  ]
+}

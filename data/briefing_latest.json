@@ -1,24 +1,24 @@
 {
-  "trade_date": "20261218",
-  "generated_at": "2026-12-18 22:42:29",
+  "trade_date": "20261221",
+  "generated_at": "2026-12-22 01:39:14",
   "count": 1,
   "stocks": [
     {
       "rank": 1,
-      "code": "017900",
-      "name": "광전자",
+      "code": "010170",
+      "name": "대한광통신",
       "route": "ATTACK",
-      "score": 67.7,
-      "close": 7080,
-      "entry": 7080,
-      "stop": 6510,
-      "target1": 8590,
-      "target2": 9430,
-      "est_win_rate": 0.434,
-      "rr": 2.6,
-      "sector": "반도체",
-      "market": "KOSPI",
-      "url": "https://ldyprotrader.com/stock/017900"
+      "score": 61.0,
+      "close": 14930,
+      "entry": 14930,
+      "stop": 14120,
+      "target1": 17500,
+      "target2": 19870,
+      "est_win_rate": 0.478,
+      "rr": 3.2,
+      "sector": "기타",
+      "market": "KOSDAQ",
+      "url": "https://ldyprotrader.com/stock/010170"
     }
   ]
 }
