@@ -1,14 +1,14 @@
 {
  "live_from": "20260828",
  "target_days": 20,
- "days_total": 71,
+ "days_total": 72,
  "days_measured": 6,
- "picks_total": 325,
- "picks_measured": 6,
- "avg_ret_pct_after_cost": -0.14964642598554523,
- "win_rate": 0.5,
- "stop_rate": 0.3333333333333333,
- "positive_days": 2,
+ "picks_total": 330,
+ "picks_measured": 7,
+ "avg_ret_pct_after_cost": -0.8997507230235096,
+ "win_rate": 0.42857142857142855,
+ "stop_rate": 0.42857142857142855,
+ "positive_days": 1,
  "daily": [
   {
    "ymd": "20260831",
@@ -24,7 +24,7 @@
   },
   {
    "ymd": "20261105",
-   "ret_pct": 0.491
+   "ret_pct": -4.009
   },
   {
    "ymd": "20261127",

@@ -791,3 +791,7 @@
 20261218,257720,실리콘투,True,False,True,False,BUY,100.0,18.0,18.0,10.2,WAIT,1.56,0.0,-2.29,-39.0,GREEN,recommend_20261218.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261221,010170,대한광통신,True,True,False,True,BUY,100.0,61.0,61.0,33.0,ATTACK,3.17,0.0,-0.99,10.68,GREEN,recommend_20261221.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
 20261221,257720,실리콘투,True,False,True,False,BUY,100.0,19.4,19.4,11.4,ARMED,1.87,0.0,-3.16,-39.92,GREEN,recommend_20261221.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261222,084370,유진테크,True,True,False,True,BUY,70.0,11.0,11.0,6.2,WAIT,3.6,0.0,-28.3,-7.67,GREEN,recommend_20261222.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261222,264850,이랜시스,True,False,True,False,BUY,100.0,55.8,55.8,28.4,CARRY,2.2,0.0,0.06,-7.43,GREEN,recommend_20261222.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261222,067310,하나마이크론,True,False,True,False,BUY,80.0,19.1,19.1,13.2,WAIT,2.22,0.0,-30.9,-38.56,GREEN,recommend_20261222.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261222,000990,DB하이텍,True,False,True,False,BUY,80.0,16.4,16.4,10.1,WAIT,2.88,0.0,-22.47,-2.39,GREEN,recommend_20261222.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY

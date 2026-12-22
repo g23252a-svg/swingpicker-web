@@ -9282,5 +9282,53 @@
       "001040_20261130_WARN_DRAWDOWN_20261217",
       "001040_20261130_STOP_HIT_20261218"
     ]
+  },
+  {
+    "code": "211270",
+    "name": "AP위성",
+    "entry_ymd": "20261126",
+    "entry_px": 8960.0,
+    "qty": 0,
+    "stop_px": 8240.0,
+    "stop_px_initial": 8240.0,
+    "take_px1": 11480.0,
+    "take_px2": 12750.0,
+    "trailing_high": 13530.0,
+    "status": "CLOSED_TP",
+    "last_check_ymd": "20261222",
+    "last_close_px": 13530.0,
+    "unrealized_pnl_pct": 51.0,
+    "realized_pnl_pct": 51.0,
+    "close_ymd": "20261222",
+    "close_px": 13530.0,
+    "close_reason": "TP2_HIT",
+    "alerted_events": [
+      "211270_20261126_TP1_HIT_20261222",
+      "211270_20261126_TP2_HIT_20261222"
+    ]
+  },
+  {
+    "code": "083650",
+    "name": "비에이치아이",
+    "entry_ymd": "20261214",
+    "entry_px": 38100.0,
+    "qty": 0,
+    "stop_px": 35050.0,
+    "stop_px_initial": 35050.0,
+    "take_px1": 42450.0,
+    "take_px2": 43750.0,
+    "trailing_high": 44900.0,
+    "status": "CLOSED_TP",
+    "last_check_ymd": "20261222",
+    "last_close_px": 44400.0,
+    "unrealized_pnl_pct": 16.54,
+    "realized_pnl_pct": 16.54,
+    "close_ymd": "20261222",
+    "close_px": 44400.0,
+    "close_reason": "TP2_HIT",
+    "alerted_events": [
+      "083650_20261214_TP1_HIT_20261222",
+      "083650_20261214_TP2_HIT_20261222"
+    ]
   }
 ]

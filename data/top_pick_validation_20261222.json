@@ -1,0 +1,82 @@
+{
+  "trade_ymd": "20261222",
+  "top_pick_count": 4,
+  "top_pick_by_type": {
+    "ALPHA": 4
+  },
+  "avg_elite": 14.5,
+  "avg_rr": 2.73,
+  "min_rr": 2.2,
+  "rr_lt_1_count": 0,
+  "avg_balance": 53.1,
+  "avg_win_rate": 0.468,
+  "est_win_rate_method": "ELITE_SCORE",
+  "est_win_rate_mode": "MATURE",
+  "est_win_rate_n": 21848,
+  "routes": {
+    "WAIT": 3,
+    "CARRY": 1
+  },
+  "picks": [
+    {
+      "종목코드": "084370",
+      "종목명": "유진테크",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 6.2,
+      "RR_NOW_TP1": 3.6,
+      "BALANCE_SCORE": 72.6,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 23.1,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.469,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21848
+    },
+    {
+      "종목코드": "264850",
+      "종목명": "이랜시스",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 28.4,
+      "RR_NOW_TP1": 2.2,
+      "BALANCE_SCORE": 0.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 17.8,
+      "ROUTE": "CARRY",
+      "EST_WIN_RATE": 0.467,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21848
+    },
+    {
+      "종목코드": "067310",
+      "종목명": "하나마이크론",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 13.2,
+      "RR_NOW_TP1": 2.22,
+      "BALANCE_SCORE": 72.8,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 17.9,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.469,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21848
+    },
+    {
+      "종목코드": "000990",
+      "종목명": "DB하이텍",
+      "TOP_PICK_TYPE": "ALPHA",
+      "ELITE_SCORE": 10.1,
+      "RR_NOW_TP1": 2.88,
+      "BALANCE_SCORE": 67.0,
+      "ENTRY_GAP_PCT": 0.0,
+      "TP1_PCT": 12.3,
+      "ROUTE": "WAIT",
+      "EST_WIN_RATE": 0.469,
+      "EST_WIN_RATE_METHOD": "ELITE_SCORE",
+      "EST_WIN_RATE_MODE": "MATURE",
+      "EST_WIN_RATE_N": 21848
+    }
+  ]
+}
