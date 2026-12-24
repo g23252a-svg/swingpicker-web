@@ -802,3 +802,12 @@
 20261223,323280,태성,True,False,True,False,BUY,90.0,27.8,27.8,15.3,WAIT,4.3,0.0,-8.82,-1.22,GREEN,recommend_20261223.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261223,000990,DB하이텍,True,False,True,False,BUY,100.0,0.8,0.8,0.5,WAIT,1.58,0.0,-20.36,-34.13,GREEN,recommend_20261223.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261223,099320,쎄트렉아이,True,False,True,False,BUY,80.0,74.0,74.0,41.6,ATTACK,1.11,0.0,25.51,13.44,GREEN,recommend_20261223.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,080220,제주반도체,True,True,False,True,BUY,90.0,12.6,12.6,7.3,ARMED,3.89,0.0,-24.75,-33.66,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261224,000990,DB하이텍,True,False,True,False,BUY,100.0,14.5,14.5,8.1,ARMED,1.95,0.0,-19.46,-34.65,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,003160,디아이,True,False,True,False,BUY,100.0,53.0,53.0,27.0,CARRY,1.31,0.0,-13.19,-2.26,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,059210,메타바이오메드,True,False,True,False,BUY,100.0,58.0,58.0,30.1,CARRY,1.37,0.0,-2.45,-3.86,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,067310,하나마이크론,True,False,True,False,BUY,90.0,11.7,11.7,7.0,ARMED,2.24,0.0,-29.85,-38.18,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,042700,한미반도체,True,False,True,False,BUY,100.0,10.2,10.2,5.8,ARMED,1.86,0.0,-12.2,-26.55,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,003670,포스코퓨처엠,True,False,True,False,BUY,90.0,27.5,27.5,15.6,WAIT,4.36,0.0,-4.48,-8.25,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,161890,한국콜마,True,False,True,False,BUY,90.0,27.0,27.0,18.0,WAIT,2.52,0.0,2.47,1.22,GREEN,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261224,121600,나노신소재,True,False,True,False,BUY,90.0,58.0,58.0,32.4,CARRY,1.17,0.0,13.45,19.25,CAUTION,recommend_20261224.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY

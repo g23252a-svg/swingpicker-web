@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v20.8",
-    "as_of_ymd": "20261223",
+    "as_of_ymd": "20261224",
     "horizon_bdays": 5,
     "entry_rule": "next_open",
     "exit_rule": "horizon_close",
@@ -11,14 +11,14 @@
     "kelly_fraction_mult": 0.25,
     "kelly_cap": 0.1,
     "corporate_action_threshold_pct": 30.0,
-    "n_trades": 1124,
+    "n_trades": 1100,
     "feature_schema_version": "v20.8",
     "feature_schema_hash": "a3a49ec92a61",
     "feature_n_cols": 16,
     "entry_universe_rule": "top_pick_or_active_route",
     "entry_rule_used_counts": {
-      "top_pick_only": 612,
-      "route_active_legacy_only": 512
+      "top_pick_only": 618,
+      "route_active_legacy_only": 482
     },
     "entry_rule_all_ratio": 0.0,
     "entry_rule_trustworthy": true
@@ -27,24 +27,24 @@
     {
       "score_lo": 0,
       "score_hi": 50.0,
-      "p_win": 0.3651,
-      "n_raw": 544,
-      "n_effective": 286.9,
-      "avg_ret_net_pct": -1.5396,
-      "avg_win_ret": 5.435,
-      "avg_loss_ret": 5.5947,
-      "b_ratio": 0.9715,
+      "p_win": 0.3645,
+      "n_raw": 550,
+      "n_effective": 290.7,
+      "avg_ret_net_pct": -1.5544,
+      "avg_win_ret": 5.4498,
+      "avg_loss_ret": 5.62,
+      "b_ratio": 0.9697,
       "sufficient": true,
-      "benchmark_avg_pct": -0.779,
-      "avg_ret_excess_pct": -0.7606,
-      "p_win_excess": 0.4242
+      "benchmark_avg_pct": -0.7711,
+      "avg_ret_excess_pct": -0.7833,
+      "p_win_excess": 0.4223
     },
     {
       "score_lo": 50,
       "score_hi": 60.0,
       "p_win": 0.1429,
       "n_raw": 5,
-      "n_effective": 3.1,
+      "n_effective": 3.0,
       "avg_ret_net_pct": -4.9722,
       "avg_win_ret": 0.0,
       "avg_loss_ret": 4.9722,
@@ -52,52 +52,52 @@
       "sufficient": false,
       "benchmark_avg_pct": -3.86,
       "avg_ret_excess_pct": -1.1122,
-      "p_win_excess": 0.3348
+      "p_win_excess": 0.3353
     },
     {
       "score_lo": 60,
       "score_hi": 70.0,
-      "p_win": 0.5213,
-      "n_raw": 86,
-      "n_effective": 12.4,
-      "avg_ret_net_pct": -1.1166,
-      "avg_win_ret": 8.4818,
-      "avg_loss_ret": 10.2788,
-      "b_ratio": 0.8252,
+      "p_win": 0.542,
+      "n_raw": 78,
+      "n_effective": 11.3,
+      "avg_ret_net_pct": -0.9324,
+      "avg_win_ret": 7.922,
+      "avg_loss_ret": 10.2529,
+      "b_ratio": 0.7727,
       "sufficient": true,
-      "benchmark_avg_pct": 2.3713,
-      "avg_ret_excess_pct": -3.4879,
-      "p_win_excess": 0.3526
+      "benchmark_avg_pct": 3.2831,
+      "avg_ret_excess_pct": -4.2155,
+      "p_win_excess": 0.3511
     },
     {
       "score_lo": 70,
       "score_hi": 80.0,
-      "p_win": 0.4188,
-      "n_raw": 292,
-      "n_effective": 41.3,
-      "avg_ret_net_pct": -2.3197,
-      "avg_win_ret": 9.0695,
-      "avg_loss_ret": 10.3787,
-      "b_ratio": 0.8739,
+      "p_win": 0.4281,
+      "n_raw": 280,
+      "n_effective": 39.5,
+      "avg_ret_net_pct": -1.987,
+      "avg_win_ret": 9.0117,
+      "avg_loss_ret": 10.1164,
+      "b_ratio": 0.8908,
       "sufficient": true,
-      "benchmark_avg_pct": 1.1117,
-      "avg_ret_excess_pct": -3.4314,
-      "p_win_excess": 0.3566
+      "benchmark_avg_pct": 1.4336,
+      "avg_ret_excess_pct": -3.4206,
+      "p_win_excess": 0.3606
     },
     {
       "score_lo": 80,
       "score_hi": 90.0,
-      "p_win": 0.426,
-      "n_raw": 182,
-      "n_effective": 25.1,
-      "avg_ret_net_pct": -0.5308,
-      "avg_win_ret": 10.6146,
-      "avg_loss_ret": 8.5218,
-      "b_ratio": 1.2456,
+      "p_win": 0.4372,
+      "n_raw": 172,
+      "n_effective": 23.6,
+      "avg_ret_net_pct": -0.3029,
+      "avg_win_ret": 10.2504,
+      "avg_loss_ret": 8.2718,
+      "b_ratio": 1.2392,
       "sufficient": true,
-      "benchmark_avg_pct": 0.8179,
-      "avg_ret_excess_pct": -1.3486,
-      "p_win_excess": 0.4144
+      "benchmark_avg_pct": 1.307,
+      "avg_ret_excess_pct": -1.6099,
+      "p_win_excess": 0.4201
     },
     {
       "score_lo": 90,
@@ -112,7 +112,7 @@
       "sufficient": false,
       "benchmark_avg_pct": 3.426,
       "avg_ret_excess_pct": -5.7742,
-      "p_win_excess": 0.4141
+      "p_win_excess": 0.4145
     }
   ]
 }

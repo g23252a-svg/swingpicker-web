@@ -1,5 +1,5 @@
 {
- "trained_ymd": "20261223",
+ "trained_ymd": "20261224",
  "n_features": 106,
  "features": [
   "거래대금(억원)",
@@ -111,12 +111,12 @@
  ],
  "ok": true,
  "validated": true,
- "oos_days": 146,
- "oos_rows": 47261,
- "mean_ic": 0.0743,
- "ic_t": 4.18,
- "auc": 0.5254,
- "q5q1_spread_pct": 1.233,
+ "oos_days": 147,
+ "oos_rows": 47575,
+ "mean_ic": 0.0744,
+ "ic_t": 4.22,
+ "auc": 0.5256,
+ "q5q1_spread_pct": 1.227,
  "gate": {
   "min_ic_t": 2.0,
   "min_auc": 0.52,
@@ -125,63 +125,63 @@
  "calibration": [
   {
    "decile": 0,
-   "n": 4648,
-   "win_rate": 0.366,
-   "avg_fwd_pct": -3.333
+   "n": 4679,
+   "win_rate": 0.3678,
+   "avg_fwd_pct": -3.248
   },
   {
    "decile": 1,
-   "n": 4718,
+   "n": 4750,
    "win_rate": 0.3722,
-   "avg_fwd_pct": -2.339
+   "avg_fwd_pct": -2.33
   },
   {
    "decile": 2,
-   "n": 4739,
+   "n": 4769,
    "win_rate": 0.3691,
-   "avg_fwd_pct": -2.407
+   "avg_fwd_pct": -2.399
   },
   {
    "decile": 3,
-   "n": 4711,
-   "win_rate": 0.3581,
-   "avg_fwd_pct": -2.632
+   "n": 4744,
+   "win_rate": 0.3594,
+   "avg_fwd_pct": -2.596
   },
   {
    "decile": 4,
-   "n": 4708,
-   "win_rate": 0.3834,
-   "avg_fwd_pct": -2.092
+   "n": 4738,
+   "win_rate": 0.3839,
+   "avg_fwd_pct": -2.079
   },
   {
    "decile": 5,
-   "n": 4751,
-   "win_rate": 0.3776,
-   "avg_fwd_pct": -2.078
+   "n": 4783,
+   "win_rate": 0.3778,
+   "avg_fwd_pct": -2.065
   },
   {
    "decile": 6,
-   "n": 4723,
-   "win_rate": 0.3885,
-   "avg_fwd_pct": -1.961
+   "n": 4755,
+   "win_rate": 0.3884,
+   "avg_fwd_pct": -1.953
   },
   {
    "decile": 7,
-   "n": 4727,
-   "win_rate": 0.3992,
-   "avg_fwd_pct": -1.63
+   "n": 4758,
+   "win_rate": 0.4006,
+   "avg_fwd_pct": -1.615
   },
   {
    "decile": 8,
-   "n": 4730,
-   "win_rate": 0.3992,
-   "avg_fwd_pct": -1.542
+   "n": 4761,
+   "win_rate": 0.4014,
+   "avg_fwd_pct": -1.51
   },
   {
    "decile": 9,
-   "n": 4806,
-   "win_rate": 0.4107,
-   "avg_fwd_pct": -1.168
+   "n": 4838,
+   "win_rate": 0.4136,
+   "avg_fwd_pct": -1.128
   }
  ],
  "validation_scheme": "purged_label_end_v1",
