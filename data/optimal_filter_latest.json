@@ -372,11 +372,11 @@
     }
   ],
   "meta": {
-    "total_trades": 73160,
+    "total_trades": 73941,
     "total_win_rate": 48.0,
-    "matched_days": 178,
+    "matched_days": 180,
     "horizon": 3,
     "min_samples": 10
   },
-  "generated_at": "2026-12-24T23:47:53.610593"
+  "generated_at": "2026-12-29T02:42:49.919337"
 }
