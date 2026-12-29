@@ -822,3 +822,12 @@
 20261228,071970,HD현대마린엔진,True,False,True,False,BUY,70.0,27.6,27.6,19.9,ARMED,4.42,0.0,-4.51,-8.63,GREEN,recommend_20261228.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261228,039030,이오테크닉스,True,False,True,False,BUY,90.0,0.0,0.0,0.0,WAIT,2.62,0.0,-21.6,-2.51,GREEN,recommend_20261228.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261228,034730,SK,True,False,True,False,BUY,70.0,13.5,13.5,8.6,WAIT,7.03,0.0,-2.87,-6.77,GREEN,recommend_20261228.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,021240,코웨이,True,True,False,True,BUY,90.0,2.0,2.0,1.7,WAIT,3.09,0.0,-8.04,-3.99,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261229,001820,삼화콘덴서,True,False,True,False,BUY,100.0,43.6,43.6,24.4,ATTACK,1.46,1.5,-15.74,-10.44,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,009155,삼성전기우,True,False,True,False,BUY,90.0,8.6,8.6,7.4,ARMED,2.41,0.0,-6.26,-34.94,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,000990,DB하이텍,True,False,True,False,BUY,90.0,5.2,5.2,4.5,ARMED,1.63,1.5,-18.19,-35.16,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,059210,메타바이오메드,True,False,True,False,BUY,100.0,33.0,33.0,16.5,CARRY,2.21,0.0,-3.39,-4.74,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,039030,이오테크닉스,True,False,True,False,BUY,90.0,7.9,7.9,6.8,WAIT,2.28,0.0,-18.61,-0.3,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,042700,한미반도체,True,False,True,False,BUY,90.0,4.7,4.7,2.9,ARMED,2.35,1.5,-11.94,-2.75,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,067310,하나마이크론,True,False,True,False,BUY,90.0,3.6,3.6,3.1,ARMED,2.05,1.6,-27.62,-38.32,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261229,039490,키움증권,True,False,True,False,BUY,90.0,31.4,31.4,23.9,WAIT,1.1,0.0,5.7,3.92,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY

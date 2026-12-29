@@ -9330,5 +9330,30 @@
       "083650_20261214_TP1_HIT_20261222",
       "083650_20261214_TP2_HIT_20261222"
     ]
+  },
+  {
+    "code": "354320",
+    "name": "알멕",
+    "entry_ymd": "20261221",
+    "entry_px": 51500.0,
+    "qty": 0,
+    "stop_px": 47350.0,
+    "stop_px_initial": 47350.0,
+    "take_px1": 58200.0,
+    "take_px2": 61700.0,
+    "trailing_high": 71400.0,
+    "status": "CLOSED_TP",
+    "last_check_ymd": "20261229",
+    "last_close_px": 68800.0,
+    "unrealized_pnl_pct": 33.59,
+    "realized_pnl_pct": 33.59,
+    "close_ymd": "20261229",
+    "close_px": 68800.0,
+    "close_reason": "TP2_HIT",
+    "alerted_events": [
+      "354320_20261221_WARN_DRAWDOWN_20261222",
+      "354320_20261221_TP1_HIT_20261229",
+      "354320_20261221_TP2_HIT_20261229"
+    ]
   }
 ]
