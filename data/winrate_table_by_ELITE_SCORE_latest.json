@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "v20.8",
-    "as_of_ymd": "20261229",
+    "as_of_ymd": "20261230",
     "horizon_bdays": 5,
     "entry_rule": "next_open",
     "exit_rule": "horizon_close",
@@ -11,13 +11,13 @@
     "kelly_fraction_mult": 0.25,
     "kelly_cap": 0.1,
     "corporate_action_threshold_pct": 30.0,
-    "n_trades": 627,
+    "n_trades": 631,
     "feature_schema_version": "v20.8",
     "feature_schema_hash": "a3a49ec92a61",
     "feature_n_cols": 16,
     "entry_universe_rule": "top_pick_or_active_route",
     "entry_rule_used_counts": {
-      "top_pick_only": 627
+      "top_pick_only": 631
     },
     "entry_rule_all_ratio": 0.0,
     "entry_rule_trustworthy": true,
@@ -28,17 +28,17 @@
     {
       "score_lo": 0,
       "score_hi": 50.0,
-      "p_win": 0.3568,
-      "n_raw": 559,
-      "n_effective": 288.5,
-      "avg_ret_net_pct": -1.6186,
-      "avg_win_ret": 5.4513,
-      "avg_loss_ret": 5.65,
-      "b_ratio": 0.9648,
+      "p_win": 0.3554,
+      "n_raw": 563,
+      "n_effective": 290.3,
+      "avg_ret_net_pct": -1.6264,
+      "avg_win_ret": 5.4342,
+      "avg_loss_ret": 5.6386,
+      "b_ratio": 0.9638,
       "sufficient": true,
-      "benchmark_avg_pct": -0.7631,
-      "avg_ret_excess_pct": -0.8555,
-      "p_win_excess": 0.4129
+      "benchmark_avg_pct": -0.709,
+      "avg_ret_excess_pct": -0.9174,
+      "p_win_excess": 0.4072
     },
     {
       "score_lo": 50,
@@ -53,14 +53,14 @@
       "sufficient": false,
       "benchmark_avg_pct": -3.86,
       "avg_ret_excess_pct": -1.1122,
-      "p_win_excess": 0.3378
+      "p_win_excess": 0.3383
     },
     {
       "score_lo": 60,
       "score_hi": 70.0,
       "p_win": 0.7895,
       "n_raw": 17,
-      "n_effective": 3.0,
+      "n_effective": 2.9,
       "avg_ret_net_pct": 4.9467,
       "avg_win_ret": 6.6959,
       "avg_loss_ret": 3.2164,
@@ -83,7 +83,7 @@
       "sufficient": false,
       "benchmark_avg_pct": 2.0261,
       "avg_ret_excess_pct": -5.738,
-      "p_win_excess": 0.3379
+      "p_win_excess": 0.3382
     },
     {
       "score_lo": 80,
@@ -98,7 +98,7 @@
       "sufficient": false,
       "benchmark_avg_pct": 1.4813,
       "avg_ret_excess_pct": -10.5984,
-      "p_win_excess": 0.3453
+      "p_win_excess": 0.346
     },
     {
       "score_lo": 90,

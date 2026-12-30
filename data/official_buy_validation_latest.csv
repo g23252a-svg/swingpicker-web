@@ -831,3 +831,10 @@
 20261229,042700,한미반도체,True,False,True,False,BUY,90.0,4.7,4.7,2.9,ARMED,2.35,1.5,-11.94,-2.75,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261229,067310,하나마이크론,True,False,True,False,BUY,90.0,3.6,3.6,3.1,ARMED,2.05,1.6,-27.62,-38.32,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
 20261229,039490,키움증권,True,False,True,False,BUY,90.0,31.4,31.4,23.9,WAIT,1.1,0.0,5.7,3.92,GREEN,recommend_20261229.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,009150,삼성전기,True,True,False,True,BUY,90.0,7.4,7.4,6.4,WAIT,3.26,0.0,-13.45,-36.04,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,NOT_HOLDOUT,PENDING
+20261230,001820,삼화콘덴서,True,False,True,False,BUY,100.0,24.2,24.2,15.6,ARMED,1.76,0.0,-14.54,-10.73,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,042700,한미반도체,True,False,True,False,BUY,90.0,3.0,3.0,1.7,ARMED,2.61,0.0,-11.59,-3.23,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,067310,하나마이크론,True,False,True,False,BUY,90.0,1.6,1.6,1.4,ARMED,2.27,0.0,-26.08,-38.32,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,039490,키움증권,True,False,True,False,BUY,70.0,18.4,18.4,15.1,WAIT,2.54,0.0,-0.43,-1.68,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,192080,더블유게임즈,True,False,True,False,BUY,70.0,2.6,2.6,2.1,WAIT,4.89,0.0,-4.24,-5.43,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY
+20261230,071970,HD현대마린엔진,True,False,True,False,AVOID,0.0,8.0,8.0,7.0,CARRY,1.02,0.0,1.3,-3.09,GREEN,recommend_20261230.csv,,,,,,,,,,False,False,,PENDING,NOT_OFFICIAL_BUY

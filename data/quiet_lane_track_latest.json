@@ -1,9 +1,9 @@
 {
  "live_from": "20260828",
  "target_days": 20,
- "days_total": 76,
+ "days_total": 77,
  "days_measured": 6,
- "picks_total": 350,
+ "picks_total": 355,
  "picks_measured": 7,
  "avg_ret_pct_after_cost": -0.8997507230235096,
  "win_rate": 0.42857142857142855,

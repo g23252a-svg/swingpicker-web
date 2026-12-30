@@ -6,18 +6,18 @@
  "axes": {
   "STRUCT_SCORE": {
    "n_days": 55,
-   "mean_ic": -0.0638,
-   "t_stat": -2.65,
+   "mean_ic": -0.0677,
+   "t_stat": -2.84,
    "orientation": 1,
    "pct_positive": 0.364,
    "verdict": "역주행"
   },
   "TIMING_SCORE": {
    "n_days": 55,
-   "mean_ic": -0.0373,
-   "t_stat": -1.6,
+   "mean_ic": -0.041,
+   "t_stat": -1.79,
    "orientation": 1,
-   "pct_positive": 0.418,
+   "pct_positive": 0.382,
    "verdict": "무신호"
   },
   "AI_SCORE": {
@@ -26,31 +26,31 @@
   },
   "FINAL_SCORE": {
    "n_days": 55,
-   "mean_ic": -0.05,
-   "t_stat": -2.08,
+   "mean_ic": -0.0545,
+   "t_stat": -2.3,
    "orientation": 1,
-   "pct_positive": 0.436,
+   "pct_positive": 0.4,
    "verdict": "역주행"
   },
   "ELITE_SCORE": {
    "n_days": 55,
-   "mean_ic": -0.0295,
-   "t_stat": -1.86,
+   "mean_ic": -0.0257,
+   "t_stat": -1.57,
    "orientation": 1,
    "pct_positive": 0.455,
    "verdict": "무신호"
   },
   "POC_GAP": {
    "n_days": 55,
-   "mean_ic": -0.0524,
-   "t_stat": -2.36,
+   "mean_ic": -0.0518,
+   "t_stat": -2.31,
    "orientation": -1,
-   "pct_positive": 0.455,
+   "pct_positive": 0.4,
    "verdict": "유효"
   }
  },
  "warnings": [
-  "⚠️ 축 역주행: STRUCT_SCORE IC -0.0638 (t=-2.7, 55일) — 점수가 높을수록 수익률 낮음",
-  "⚠️ 축 역주행: FINAL_SCORE IC -0.0500 (t=-2.1, 55일) — 점수가 높을수록 수익률 낮음"
+  "⚠️ 축 역주행: STRUCT_SCORE IC -0.0677 (t=-2.8, 55일) — 점수가 높을수록 수익률 낮음",
+  "⚠️ 축 역주행: FINAL_SCORE IC -0.0545 (t=-2.3, 55일) — 점수가 높을수록 수익률 낮음"
  ]
 }
